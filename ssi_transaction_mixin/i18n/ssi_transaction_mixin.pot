@@ -85,6 +85,7 @@ msgid ""
 msgstr ""
 
 #. module: ssi_transaction_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_mixin.field_ir_translation__display_name
 #: model:ir.model.fields,field_description:ssi_transaction_mixin.field_mixin_transaction__display_name
 msgid "Display Name"
 msgstr ""
@@ -157,6 +158,7 @@ msgid "Future Activities"
 msgstr ""
 
 #. module: ssi_transaction_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_mixin.field_ir_translation__id
 #: model:ir.model.fields,field_description:ssi_transaction_mixin.field_mixin_transaction__id
 msgid "ID"
 msgstr ""
@@ -188,6 +190,7 @@ msgid "Is Follower"
 msgstr ""
 
 #. module: ssi_transaction_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_mixin.field_ir_translation____last_update
 #: model:ir.model.fields,field_description:ssi_transaction_mixin.field_mixin_transaction____last_update
 msgid "Last Modified on"
 msgstr ""
@@ -391,6 +394,11 @@ msgid ""
 "  Manual number assignment can be done in 'Draft' state\n"
 "  Only user with 'Can Manualy Assign Number' policy can manually assign number.\n"
 "* Transaction with number other than '/' can not be deleted."
+msgstr ""
+
+#. module: ssi_transaction_mixin
+#: model:ir.model,name:ssi_transaction_mixin.model_ir_translation
+msgid "Translation"
 msgstr ""
 
 #. module: ssi_transaction_mixin
