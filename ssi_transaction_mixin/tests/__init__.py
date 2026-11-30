@@ -4,3 +4,4 @@
 
 from . import test_mixin_transaction
 from . import test_field_wrapper_null_guard_js
+from . import test_ir_translation_selection

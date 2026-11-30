@@ -1,1 +1,2 @@
 unit-test setiap-class-test-turunan-yamltransactioncase|tests/test_field_wrapper_null_guard_js.py TestFieldWrapperNullGuardJs memakai HttpCase -- Trigger P7 (L-19): the QUnit runner needs a browser, which the YAML DSL cannot drive because its base class is locked to TransactionCase
+ik modul-tak-punya-direktori-docs-belum-ada-ik-sama-sekali|docs/ -- The only concrete model is a technical extension of ir.translation with no user-facing action, field or view; the mixin itself is abstract and has no IK

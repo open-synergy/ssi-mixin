@@ -39,6 +39,18 @@ To install this module, you need to:
 5.  Search For *Transaction Mixin*
 6.  Install the module
 
+Known issues / Roadmap
+======================
+
+* Selection labels (for example the ``state`` values) are translated per
+  concrete model, so a model inheriting this mixin would otherwise show them
+  untranslated. When translations are loaded, this module copies the
+  translation of a mixin selection label to the selection records of the
+  inheriting models that declare the same field, value and source label and
+  have no translation yet. Existing translations are never overwritten, and
+  no per-module entries are needed in the ``.po`` files of concrete modules.
+  Existing instances are fixed by upgrading the module.
+
 Bug Tracker
 ===========
 
