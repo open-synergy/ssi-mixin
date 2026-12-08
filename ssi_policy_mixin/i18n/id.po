@@ -1,0 +1,272 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_policy_mixin
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 00:00+0000\n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__template_id
+msgid "# Template"
+msgstr "# Templat"
+
+#. module: ssi_policy_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_policy_mixin.policy_template_detail_view_form
+msgid "Activate"
+msgstr "Aktifkan"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__active
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__additional_python_code
+msgid "Additional Python Code"
+msgstr "Kode Python Tambahan"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_mixin_policy__allowed_policy_template_ids
+msgid "Allowed Policy Templates"
+msgstr "Templat Kebijakan yang Diizinkan"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__allowed_state_ids
+msgid "Allowed States"
+msgstr "Status yang Diizinkan"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields.selection,name:ssi_policy_mixin.selection__policy_template_detail__computation_method__use_group
+msgid "Any User In Specific Groups"
+msgstr "Pengguna Mana Pun dalam Grup Tertentu"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields.selection,name:ssi_policy_mixin.selection__policy_template_detail__computation_method__use_both
+msgid "Both Specific User And Group"
+msgstr "Pengguna dan Grup Tertentu"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__company_id
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__company_id
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_policy_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_policy_mixin.policy_template_view_form
+msgid "Computation"
+msgstr "Perhitungan"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__create_uid
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__create_date
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__detail_ids
+#: model_terms:ir.ui.view,arch_db:ssi_policy_mixin.policy_template_view_form
+msgid "Details"
+msgstr "Detail"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_mixin_policy__display_name
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__display_name
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__domain
+msgid "Domain"
+msgstr "Domain"
+
+#. module: ssi_policy_mixin
+#: code:addons/ssi_policy_mixin/models/mixin_policy.py:0
+#: code:addons/ssi_policy_mixin/models/policy_template_detail.py:0
+#, python-format
+msgid ""
+"Error evaluating conditions.\n"
+" %s"
+msgstr ""
+"Kesalahan saat mengevaluasi kondisi.\n"
+" %s"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__field_id
+msgid "Field"
+msgstr "Field"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__group_ids
+msgid "Groups"
+msgstr "Grup"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_mixin_policy__id
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__id
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_mixin_policy____last_update
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template____last_update
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__write_uid
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__write_date
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_policy_mixin
+#: model:ir.model,name:ssi_policy_mixin.model_mixin_policy
+msgid "Mixin Object for Workflow Policy"
+msgstr "Objek Mixin untuk Kebijakan Alur Kerja"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__model
+#: model_terms:ir.ui.view,arch_db:ssi_policy_mixin.policy_template_view_search
+msgid "Model"
+msgstr "Model"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__note
+#: model_terms:ir.ui.view,arch_db:ssi_policy_mixin.policy_template_view_form
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_policy_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_policy_mixin.policy_template_detail_view_form
+msgid "Policies"
+msgstr "Kebijakan"
+
+#. module: ssi_policy_mixin
+#: model:ir.ui.menu,name:ssi_policy_mixin.root_policy_template_menu
+msgid "Policy"
+msgstr "Kebijakan"
+
+#. module: ssi_policy_mixin
+#: model:ir.model,name:ssi_policy_mixin.model_policy_template
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_mixin_policy__policy_template_id
+msgid "Policy Template"
+msgstr "Templat Kebijakan"
+
+#. module: ssi_policy_mixin
+#: model:ir.model,name:ssi_policy_mixin.model_policy_template_detail
+msgid "Policy Template Detail"
+msgstr "Detail Templat Kebijakan"
+
+#. module: ssi_policy_mixin
+#: model:ir.actions.act_window,name:ssi_policy_mixin.policy_template_action
+msgid "Policy Templates"
+msgstr "Templat Kebijakan"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__python_code
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__python_code
+msgid "Python Code"
+msgstr "Kode Python"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields.selection,name:ssi_policy_mixin.selection__policy_template_detail__computation_method__use_python
+msgid "Python Expression"
+msgstr "Ekspresi Python"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__model_id
+msgid "Referenced Model"
+msgstr "Model yang Direferensikan"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__restrict_additional
+#: model_terms:ir.ui.view,arch_db:ssi_policy_mixin.policy_template_detail_view_form
+msgid "Restriction Based on Additional Python Code"
+msgstr "Pembatasan Berdasarkan Kode Python Tambahan"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__restrict_state
+msgid "Restriction Based on State"
+msgstr "Pembatasan Berdasarkan Status"
+
+#. module: ssi_policy_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_policy_mixin.policy_template_detail_view_form
+msgid "Restriction Based on States"
+msgstr "Pembatasan Berdasarkan Status"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__restrict_user
+msgid "Restriction Based on User"
+msgstr "Pembatasan Berdasarkan Pengguna"
+
+#. module: ssi_policy_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_policy_mixin.policy_template_detail_view_form
+msgid "Restriction Based on Users"
+msgstr "Pembatasan Berdasarkan Pengguna"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__sequence
+msgid "Sequence"
+msgstr "Urutan"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields.selection,name:ssi_policy_mixin.selection__policy_template_detail__computation_method__use_user
+msgid "Specific User"
+msgstr "Pengguna Tertentu"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template__state_field_id
+msgid "State Field"
+msgstr "Field Status"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__state_ids
+msgid "States"
+msgstr "Status"
+
+#. module: ssi_policy_mixin
+#: model:ir.ui.menu,name:ssi_policy_mixin.policy_template_menu
+msgid "Templates"
+msgstr "Templat"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__computation_method
+msgid "User Evaluation Method"
+msgstr "Metode Evaluasi Pengguna"
+
+#. module: ssi_policy_mixin
+#: model:ir.model.fields,field_description:ssi_policy_mixin.field_policy_template_detail__user_ids
+msgid "Users"
+msgstr "Pengguna"
