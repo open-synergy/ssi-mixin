@@ -10,6 +10,7 @@ msgstr ""
 "PO-Revision-Date: 2025-11-17 08:53+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
+"Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
@@ -163,7 +164,8 @@ msgstr ""
 "\n"
 "* Data tidak aktif tidak dapat dipilih saat membuat transaksi baru\n"
 "* Transaksi dengan data master tidak aktif masih dapat dilihat\n"
-"* Setel data master menjadi tidak aktif jika data master tidak lagi diperlukan,\n"
+"* Setel data master menjadi tidak aktif jika data master tidak lagi "
+"diperlukan,\n"
 "tetapi data master sudah digunakan pada transaksi"
 
 #. module: ssi_master_data_mixin
@@ -296,3 +298,13 @@ msgstr "Pesan Belum Dibaca"
 #: model:ir.model.fields,field_description:ssi_master_data_mixin.field_mixin_master_data__message_unread_counter
 msgid "Unread Messages Counter"
 msgstr "Penghitung Pesan Belum Dibaca"
+
+#. module: ssi_master_data_mixin
+#: model:ir.model.fields,field_description:ssi_master_data_mixin.field_mixin_master_data__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_master_data_mixin
+#: model:ir.model.fields,help:ssi_master_data_mixin.field_mixin_master_data__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
