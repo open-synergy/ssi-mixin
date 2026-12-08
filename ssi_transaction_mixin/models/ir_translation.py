@@ -4,6 +4,10 @@
 
 from odoo import api, models
 
+# Languages whose selection label copy is deferred until the end of the
+# module loading process, per database name.
+_PENDING_COPY_LANGS = {}
+
 
 class IrTranslation(models.Model):
     _inherit = "ir.translation"
@@ -82,6 +86,10 @@ class IrTranslation(models.Model):
         it only lists itself, yet donor and target records belong to
         the mixin module.
 
+        While the registry is not ready (module install/upgrade) the
+        copy is only recorded, and ``_register_hook`` runs it once for
+        the whole loading process. Otherwise it runs immediately.
+
         :param modules: names of the modules being loaded
         :param langs: language codes being loaded
         :param overwrite: standard overwrite flag, never applied to
@@ -89,5 +97,25 @@ class IrTranslation(models.Model):
         :return: result of the standard method
         """
         res = super()._load_module_terms(modules, langs, overwrite=overwrite)
-        self._ssi_copy_inherited_selection_terms(langs)
+        if self.pool.ready:
+            self._ssi_copy_inherited_selection_terms(langs)
+        else:
+            pending = [lang for lang in (langs or []) if lang != "en_US"]
+            if pending:
+                dbname = self.env.cr.dbname
+                _PENDING_COPY_LANGS.setdefault(dbname, set()).update(pending)
+        return res
+
+    def _register_hook(self):
+        """Run the deferred selection label copy once per loading process.
+
+        Called by the standard loading after all modules are loaded.
+        When no copy is pending this is a no-op.
+
+        :return: result of the standard method
+        """
+        res = super()._register_hook()
+        langs = _PENDING_COPY_LANGS.pop(self.env.cr.dbname, None)
+        if langs:
+            self._ssi_copy_inherited_selection_terms(sorted(langs))
         return res
