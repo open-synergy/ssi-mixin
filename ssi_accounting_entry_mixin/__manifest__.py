@@ -4,7 +4,7 @@
 
 {
     "name": "Accounting Entry Mixin",
-    "version": "14.0.1.10.0",
+    "version": "14.0.1.10.1",
     "website": "https://simetri-sinergi.id",
     "author": "OpenSynergy Indonesia, PT. Simetri Sinergi Indonesia",
     "license": "AGPL-3",
