@@ -1,0 +1,163 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_product_line_price_mixin
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__allowed_pricelist_ids
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__allowed_pricelist_ids
+msgid "Allowed Pricelists"
+msgstr "Daftar Harga yang Diizinkan"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__allowed_uom_ids
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__allowed_uom_ids
+msgid "Allowed UoMs"
+msgstr "Satuan Ukur yang Diizinkan"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__currency_id
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__currency_id
+msgid "Currency"
+msgstr "Mata Uang"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__name
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__name
+msgid "Description"
+msgstr "Deskripsi"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__display_name
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__id
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price____last_update
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__note
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__price_subtotal
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__price_subtotal
+msgid "Price Subtotal"
+msgstr "Subtotal Harga"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__price_unit
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__price_unit
+msgid "Price Unit"
+msgstr "Harga Satuan"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__pricelist_id
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__pricelist_id
+msgid "Pricelist"
+msgstr "Daftar Harga"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__product_id
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__product_id
+msgid "Product"
+msgstr "Produk"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__product_category_id
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__product_category_id
+msgid "Product Category"
+msgstr "Kategori Produk"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model,name:ssi_product_line_price_mixin.model_mixin_product_line_price
+msgid "Product Line Mixin - With Price"
+msgstr "Mixin Baris Produk - Dengan Harga"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model,name:ssi_product_line_price_mixin.model_mixin_product_line_price_multiplier
+msgid "Product Line Mixin - With Price and Multiplier"
+msgstr "Mixin Baris Produk - Dengan Harga dan Pengali"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.ui.menu,name:ssi_product_line_price_mixin.menu_product_line_price
+msgid "Product Line With Price"
+msgstr "Baris Produk Dengan Harga"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__quantity
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__quantity
+msgid "Quantity"
+msgstr "Kuantitas"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,help:ssi_product_line_price_mixin.field_mixin_product_line_price__product_category_id
+#: model:ir.model.fields,help:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__product_category_id
+msgid "Select category for the current product"
+msgstr "Pilih kategori untuk produk saat ini"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__sequence
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__sequence
+msgid "Sequence"
+msgstr "Urutan"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__standard_price_subtotal
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__standard_price_subtotal
+msgid "Standard Price Subtotal"
+msgstr "Subtotal Harga Standar"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__standard_price_subtotal_diff
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__standard_price_subtotal_diff
+msgid "Standard Price Subtotal Diff."
+msgstr "Selisih Subtotal Harga Standar"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__standard_price_unit
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__standard_price_unit
+msgid "Standard Price Unit"
+msgstr "Harga Satuan Standar"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__standard_price_unit_diff
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__standard_price_unit_diff
+msgid "Standard Price Unit Diff."
+msgstr "Selisih Harga Satuan Standar"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__uom_id
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__uom_id
+msgid "UoM"
+msgstr "Satuan Ukur"
+
+#. module: ssi_product_line_price_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price__uom_quantity
+#: model:ir.model.fields,field_description:ssi_product_line_price_mixin.field_mixin_product_line_price_multiplier__uom_quantity
+msgid "UoM Quantity"
+msgstr "Kuantitas Satuan Ukur"
