@@ -1,0 +1,204 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_state_change_constrain_mixin
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 00:00+0000\n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__active
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template_detail__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__allowed_check_item_ids
+msgid "Allowed Check Items"
+msgstr "Butir Pengecekan yang Diizinkan"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template_detail__allowed_state_ids
+msgid "Allowed States"
+msgstr "Status yang Diizinkan"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__company_id
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template_detail__company_id
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_state_change_constrain_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_state_change_constrain_mixin.state_change_constrain_template_view_form
+msgid "Computation"
+msgstr "Perhitungan"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__create_uid
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template_detail__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__create_date
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template_detail__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__detail_ids
+#: model_terms:ir.ui.view,arch_db:ssi_state_change_constrain_mixin.state_change_constrain_template_view_form
+msgid "Details"
+msgstr "Detail"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_mixin_state_change_constrain__display_name
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_mixin_status_check__display_name
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__display_name
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template_detail__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_state_change_constrain_mixin
+#: code:addons/ssi_state_change_constrain_mixin/models/mixin_state_change_constrain.py:0
+#, python-format
+msgid ""
+"Error evaluating conditions.\n"
+" %s"
+msgstr ""
+"Kesalahan saat mengevaluasi kondisi.\n"
+" %s"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_mixin_state_change_constrain__id
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_mixin_status_check__id
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__id
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template_detail__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_mixin_state_change_constrain____last_update
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_mixin_status_check____last_update
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template____last_update
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template_detail____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__write_uid
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template_detail__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__write_date
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template_detail__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model,name:ssi_state_change_constrain_mixin.model_mixin_state_change_constrain
+msgid "Mixin Object for State Change Constrain"
+msgstr "Objek Mixin untuk Batasan Perubahan Status"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model,name:ssi_state_change_constrain_mixin.model_mixin_status_check
+msgid "Mixin Object for Status Check"
+msgstr "Objek Mixin untuk Pengecekan Status"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__model
+#: model_terms:ir.ui.view,arch_db:ssi_state_change_constrain_mixin.state_change_constrain_template_view_search
+msgid "Model"
+msgstr "Model"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_state_change_constrain_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_state_change_constrain_mixin.state_change_constrain_template_view_form
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__note
+msgid "Notes"
+msgstr "Catatan"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__python_code
+msgid "Python Code"
+msgstr "Kode Python"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__model_id
+msgid "Referenced Model"
+msgstr "Model yang Direferensikan"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__sequence
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template_detail__sequence
+msgid "Sequence"
+msgstr "Urutan"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template_detail__state_id
+msgid "State"
+msgstr "Status"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.ui.menu,name:ssi_state_change_constrain_mixin.menu_state_change_constrain
+msgid "State Change Constrain"
+msgstr "Batasan Perubahan Status"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model,name:ssi_state_change_constrain_mixin.model_state_change_constrain_template
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_mixin_state_change_constrain__state_change_constrain_template_id
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template_detail__template_id
+msgid "State Change Constrain Template"
+msgstr "Templat Batasan Perubahan Status"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.actions.act_window,name:ssi_state_change_constrain_mixin.state_change_constrain_template_action
+msgid "State Change Constrain Templates"
+msgstr "Templat Batasan Perubahan Status"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__state_field_id
+msgid "State Field"
+msgstr "Field Status"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template_detail__status_check_item_ids
+msgid "Status Check Item"
+msgstr "Butir Pengecekan Status"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model.fields,field_description:ssi_state_change_constrain_mixin.field_state_change_constrain_template__status_check_template_id
+#: model_terms:ir.ui.view,arch_db:ssi_state_change_constrain_mixin.state_change_constrain_template_view_search
+msgid "Status Check Template"
+msgstr "Templat Pengecekan Status"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.model,name:ssi_state_change_constrain_mixin.model_state_change_constrain_template_detail
+msgid "Status Check Template Detail"
+msgstr "Detail Templat Pengecekan Status"
+
+#. module: ssi_state_change_constrain_mixin
+#: model:ir.ui.menu,name:ssi_state_change_constrain_mixin.state_change_constrain_template_menu
+msgid "Templates"
+msgstr "Templat"
