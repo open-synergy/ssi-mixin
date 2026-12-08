@@ -1,0 +1,1381 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_data_requirement_mixin
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_data_requirement_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement_view_search
+msgid "# DRP"
+msgstr "No. PKD"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_detail__data_id
+msgid "# Data"
+msgstr "No. Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__package_id
+msgid "# Data Requirement Package"
+msgstr "No. Paket Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__name
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__name
+msgid "# Document"
+msgstr "No. Dokumen"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_detail__package_id
+msgid "# Package"
+msgstr "No. Paket"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__message_needaction
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__message_needaction
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__message_needaction
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__message_needaction
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__message_needaction
+msgid "Action Needed"
+msgstr "Tindakan Diperlukan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__active
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__active
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__active_approval_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__active_approval_ids
+msgid "Active Approvals"
+msgstr "Persetujuan Aktif"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__active_approver_partner_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__active_approver_partner_ids
+msgid "Active Partners"
+msgstr "Mitra Aktif"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__active_approver_user_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__active_approver_user_ids
+msgid "Active Users"
+msgstr "Pengguna Aktif"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__activity_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__activity_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__activity_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__activity_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__activity_state
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__activity_state
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__activity_state
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__activity_state
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.actions.act_window,name:ssi_data_requirement_mixin.add_data_requirement_action
+#: model:ir.model,name:ssi_data_requirement_mixin.model_add_data_requirement
+msgid "Add Data Requirement"
+msgstr "Tambah Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement
+msgid "Add Data Requirements"
+msgstr "Tambah Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_all_group
+#: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_package_all_group
+msgid "All"
+msgstr "Semua"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__allowed_contact_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__allowed_contact_ids
+msgid "Allowed Contact"
+msgstr "Kontak yang Diizinkan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_mixin_data_requirement__allowed_partner_id
+msgid "Allowed Partner"
+msgstr "Mitra yang Diizinkan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__allowed_policy_template_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__allowed_policy_template_ids
+msgid "Allowed Policy Templates"
+msgstr "Templat Kebijakan yang Diizinkan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__approval_template_id
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__approval_template_id
+msgid "Approval Configuration"
+msgstr "Konfigurasi Persetujuan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__approval_template_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__approval_template_id
+msgid "Approval Template"
+msgstr "Templat Persetujuan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__approval_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__approval_ids
+msgid "Approvals"
+msgstr "Persetujuan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__approve_ok
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__approve_ok
+msgid ""
+"Approve policy\n"
+"\n"
+"* If active user can see and execute 'Approve' button"
+msgstr ""
+"Kebijakan persetujuan\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Setujui'"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__approved
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__approved
+msgid "Approved"
+msgstr "Disetujui"
+
+#. module: ssi_data_requirement_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.add_data_requirement_view_form
+msgid "Are you sure?"
+msgstr "Apakah Anda yakin?"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__attachment_id
+#: model:ir.model.fields.selection,name:ssi_data_requirement_mixin.selection__data_requirement__mode__attachment
+#: model:ir.model.fields.selection,name:ssi_data_requirement_mixin.selection__data_requirement_type__mode__attachment
+msgid "Attachment"
+msgstr "Lampiran"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__approve_ok
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__approve_ok
+msgid "Can Approve"
+msgstr "Dapat Menyetujui"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__cancel_ok
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__cancel_ok
+msgid "Can Cancel"
+msgstr "Dapat Membatalkan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__confirm_ok
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__confirm_ok
+msgid "Can Confirm"
+msgstr "Dapat Mengonfirmasi"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__done_ok
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__done_ok
+msgid "Can Finished"
+msgstr "Dapat Diselesaikan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__manual_number_ok
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__manual_number_ok
+msgid "Can Input Manual Document Number"
+msgstr "Dapat Mengisi Nomor Dokumen Manual"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__reject_ok
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__reject_ok
+msgid "Can Reject"
+msgstr "Dapat Menolak"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__restart_ok
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__restart_ok
+msgid "Can Restart"
+msgstr "Dapat Memulai Ulang"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__restart_approval_ok
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__restart_approval_ok
+msgid "Can Restart Approval"
+msgstr "Dapat Memulai Ulang Persetujuan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__open_ok
+msgid "Can Start"
+msgstr "Dapat Memulai"
+
+#. module: ssi_data_requirement_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.add_data_requirement_view_form
+msgid "Cancel"
+msgstr "Batal"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__cancel_reason_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__cancel_reason_id
+msgid "Cancel Reason"
+msgstr "Alasan Pembatalan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__cancel_ok
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__cancel_ok
+msgid ""
+"Cancel policy\n"
+"\n"
+"* If active user can see and execute 'Cancel' button"
+msgstr ""
+"Kebijakan pembatalan\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Batal'"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.ui.menu,name:ssi_data_requirement_mixin.data_requirement_type_category_menu
+msgid "Categories"
+msgstr "Kategori"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_add_data_requirement__category_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__category_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__category_id
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement_view_search
+msgid "Category"
+msgstr "Kategori"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__code
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__code
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__date_commitment
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__date_commitment
+msgid "Commitment Date"
+msgstr "Tanggal Komitmen"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__company_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__company_id
+#: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_company_group
+#: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_package_company_group
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__company_partner_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__company_partner_id
+msgid "Company Partner"
+msgstr "Mitra Perusahaan"
+
+#. module: ssi_data_requirement_mixin
+#: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_company_child_group
+#: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_package_company_child_group
+msgid "Company and All Child Companies"
+msgstr "Perusahaan dan Seluruh Perusahaan Turunan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__company_id
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__company_id
+msgid ""
+"Company that own the document\n"
+"\n"
+"* Automatically filled with user's company.\n"
+"  Default company can be changed"
+msgstr ""
+"Perusahaan yang memiliki dokumen\n"
+"\n"
+"* Otomatis diisi dengan perusahaan pengguna.\n"
+"  Perusahaan default dapat diubah"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.ui.menu,name:ssi_data_requirement_mixin.menu_data_requirement_configuration
+msgid "Configuration"
+msgstr "Konfigurasi"
+
+#. module: ssi_data_requirement_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.add_data_requirement_view_form
+msgid "Confirm"
+msgstr "Konfirmasi"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__confirm_ok
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__confirm_ok
+msgid ""
+"Confirm policy\n"
+"\n"
+"* If active user can see and execute 'Confirm' button"
+msgstr ""
+"Kebijakan konfirmasi\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Konfirmasi'"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__contact_partner_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__contact_partner_id
+msgid "Contact"
+msgstr "Kontak"
+
+#. module: ssi_data_requirement_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement_package_view_form
+msgid "Create Data Requirement"
+msgstr "Buat Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement
+msgid "Create Data Requirements"
+msgstr "Buat Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_add_data_requirement__create_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__create_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_configurator__create_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_document__create_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__create_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_detail__create_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__create_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type_detail__create_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__create_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_add_data_requirement__create_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__create_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_configurator__create_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_document__create_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__create_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_detail__create_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__create_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type_detail__create_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__create_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__data_text
+#: model:ir.module.category,name:ssi_data_requirement_mixin.data_module_category
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement_view_form
+msgid "Data"
+msgstr "Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.module.category,name:ssi_data_requirement_mixin.data_configurator_module_category
+msgid "Data - Configurator"
+msgstr "Data - Konfigurator"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.module.category,name:ssi_data_requirement_mixin.data_data_ownership_module_category
+msgid "Data - Data Ownership"
+msgstr "Data - Kepemilikan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.module.category,name:ssi_data_requirement_mixin.data_report_module_category
+msgid "Data - Report"
+msgstr "Data - Laporan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.module.category,name:ssi_data_requirement_mixin.data_wizard_module_category
+msgid "Data - Wizard"
+msgstr "Data - Wizard"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.module.category,name:ssi_data_requirement_mixin.data_workflow_module_category
+msgid "Data - Workflow"
+msgstr "Data - Alur Kerja"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model,name:ssi_data_requirement_mixin.model_data_requirement
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_document__data_requirement_id
+#: model:ir.module.category,name:ssi_data_requirement_mixin.data_requirement_data_ownership_module_category
+#: model:ir.module.category,name:ssi_data_requirement_mixin.data_requirement_module_category
+#: model:ir.ui.menu,name:ssi_data_requirement_mixin.menu_root_data_requirement
+#: model:ir.ui.menu,name:ssi_data_requirement_mixin.menu_root_data_requirement_configuration
+msgid "Data Requirement"
+msgstr "Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement_filter
+msgid "Data Requirement Complete"
+msgstr "Kebutuhan Data Lengkap"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model,name:ssi_data_requirement_mixin.model_data_requirement_configurator
+msgid "Data Requirement Configurator"
+msgstr "Konfigurator Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model,name:ssi_data_requirement_mixin.model_mixin_data_requirement_configurator
+msgid "Data Requirement Configurator Mixin"
+msgstr "Mixin Konfigurator Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model,name:ssi_data_requirement_mixin.model_data_requirement_document
+msgid "Data Requirement Document Link"
+msgstr "Tautan Dokumen Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement_filter
+msgid "Data Requirement In Progress"
+msgstr "Kebutuhan Data Dalam Proses"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model,name:ssi_data_requirement_mixin.model_mixin_data_requirement
+msgid "Data Requirement Mixin"
+msgstr "Mixin Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement_filter
+msgid "Data Requirement Not Needed"
+msgstr "Kebutuhan Data Tidak Diperlukan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model,name:ssi_data_requirement_mixin.model_data_requirement_package
+#: model:ir.module.category,name:ssi_data_requirement_mixin.data_requirement_package_data_ownership_module_category
+#: model:ir.module.category,name:ssi_data_requirement_mixin.data_requirement_package_module_category
+#: model:ir.ui.menu,name:ssi_data_requirement_mixin.menu_root_data_requirement_package_configuration
+msgid "Data Requirement Package"
+msgstr "Paket Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model,name:ssi_data_requirement_mixin.model_data_requirement_package_detail
+msgid "Data Requirement Package Detail"
+msgstr "Detail Paket Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model,name:ssi_data_requirement_mixin.model_data_requirement_package_type
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type_detail__type_id
+#: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_package_type_group
+msgid "Data Requirement Package Type"
+msgstr "Jenis Paket Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model,name:ssi_data_requirement_mixin.model_data_requirement_package_type_detail
+msgid "Data Requirement Package Type - Detail"
+msgstr "Jenis Paket Kebutuhan Data - Detail"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.actions.act_window,name:ssi_data_requirement_mixin.data_requirement_package_type_action
+msgid "Data Requirement Package Types"
+msgstr "Jenis Paket Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.actions.act_window,name:ssi_data_requirement_mixin.data_requirement_package_action
+#: model:ir.ui.menu,name:ssi_data_requirement_mixin.data_requirement_package_menu
+msgid "Data Requirement Packages"
+msgstr "Paket Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__data_requirement_status
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_mixin_data_requirement__data_requirement_status
+msgid "Data Requirement Status"
+msgstr "Status Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model,name:ssi_data_requirement_mixin.model_data_requirement_type
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_configurator__type_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_detail__type_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type_detail__data_type_id
+#: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_type_group
+msgid "Data Requirement Type"
+msgstr "Jenis Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.actions.act_window,name:ssi_data_requirement_mixin.data_requirement_type_category_action
+msgid "Data Requirement Type Categories"
+msgstr "Kategori Jenis Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model,name:ssi_data_requirement_mixin.model_data_requirement_type_category
+#: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_type_category_group
+msgid "Data Requirement Type Category"
+msgstr "Kategori Jenis Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.actions.act_window,name:ssi_data_requirement_mixin.data_requirement_type_action
+msgid "Data Requirement Types"
+msgstr "Jenis Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.actions.act_window,name:ssi_data_requirement_mixin.data_requirement_action
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__data_requirement_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_mixin_data_requirement__data_requirement_document_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_mixin_data_requirement_configurator__data_requirement_ids
+#: model:ir.ui.menu,name:ssi_data_requirement_mixin.data_requirement_menu
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement
+msgid "Data Requirements"
+msgstr "Kebutuhan Data"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__date
+msgid "Date"
+msgstr "Tanggal"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__detail_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__detail_ids
+msgid "Detail"
+msgstr "Detail"
+
+#. module: ssi_data_requirement_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement_package_type_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement_package_view_form
+msgid "Details"
+msgstr "Detail"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_add_data_requirement__display_name
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__display_name
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_configurator__display_name
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_document__display_name
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__display_name
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_detail__display_name
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__display_name
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type_detail__display_name
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__display_name
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__display_name
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_mixin_data_requirement__display_name
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_mixin_data_requirement_configurator__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_configurator__object_id
+msgid "Document ID"
+msgstr "ID Dokumen"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_configurator__model_id
+msgid "Document Type"
+msgstr "Jenis Dokumen"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields.selection,name:ssi_data_requirement_mixin.selection__data_requirement_package__data_requirement_status__done
+#: model:ir.model.fields.selection,name:ssi_data_requirement_mixin.selection__mixin_data_requirement__data_requirement_status__done
+msgid "Done"
+msgstr "Selesai"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__done_ok
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__done_ok
+msgid ""
+"Done policy\n"
+"\n"
+"* If active user can see and execute 'Done' button"
+msgstr ""
+"Kebijakan Selesai\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan mengeksekusi tombol 'Selesai'"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__duration_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__duration_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__duration_id
+msgid "Duration"
+msgstr "Durasi"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__activity_type_icon
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__activity_type_icon
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package_type__activity_type_icon
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type__activity_type_icon
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type_category__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome mis. fa-tasks"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields.selection,name:ssi_data_requirement_mixin.selection__data_requirement__mode__text
+#: model:ir.model.fields.selection,name:ssi_data_requirement_mixin.selection__data_requirement_type__mode__text
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement_type_view_form
+msgid "Free Text"
+msgstr "Teks Bebas"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__note
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+"Catatan bebas yang dilampirkan pada dokumen, digunakan untuk keterangan atau "
+"informasi tambahan terkait transaksi."
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_add_data_requirement__id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_configurator__id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_document__id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_detail__id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type_detail__id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_mixin_data_requirement__id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_mixin_data_requirement_configurator__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__activity_exception_icon
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__activity_exception_icon
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package_type__activity_exception_icon
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type__activity_exception_icon
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type_category__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menunjukkan aktivitas pengecualian."
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__message_needaction
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__message_unread
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__message_needaction
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__message_unread
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package_type__message_needaction
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package_type__message_unread
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type__message_needaction
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type__message_unread
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type_category__message_needaction
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type_category__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__message_has_error
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__message_has_error
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package_type__message_has_error
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type__message_has_error
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type_category__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan memiliki kesalahan pengiriman."
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields.selection,name:ssi_data_requirement_mixin.selection__data_requirement_package__data_requirement_status__open
+#: model:ir.model.fields.selection,name:ssi_data_requirement_mixin.selection__mixin_data_requirement__data_requirement_status__open
+msgid "In Progress"
+msgstr "Dalam Proses"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__instruction_url
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__instruction_url
+msgid "Instruction URL"
+msgstr "URL Instruksi"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__message_is_follower
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__message_is_follower
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__message_is_follower
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__message_is_follower
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_add_data_requirement____last_update
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement____last_update
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_configurator____last_update
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_document____last_update
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package____last_update
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_detail____last_update
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type____last_update
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type_detail____last_update
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type____last_update
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category____last_update
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_mixin_data_requirement____last_update
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_mixin_data_requirement_configurator____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_add_data_requirement__write_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__write_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_configurator__write_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_document__write_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__write_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_detail__write_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__write_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type_detail__write_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__write_uid
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_add_data_requirement__write_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__write_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_configurator__write_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_document__write_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__write_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_detail__write_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__write_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type_detail__write_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__write_date
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__manual_number_ok
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__manual_number_ok
+msgid ""
+"Manual number assignment policy\n"
+"\n"
+"* If active user can edit document number"
+msgstr ""
+"Kebijakan penetapan nomor manual\n"
+"\n"
+"* Jika aktif, pengguna dapat mengedit nomor dokumen"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package_type__active
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type__active
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type_category__active
+msgid ""
+"Master data status\n"
+"\n"
+"* Inactive data can not be selected when creating new transaction\n"
+"* Transaction with inactive master data can still be viewed\n"
+"* Set master data as inactive if master data no longger needed,\n"
+"but master data already used on transaction"
+msgstr ""
+"Status data master\n"
+"\n"
+"* Data tidak aktif tidak dapat dipilih saat membuat transaksi baru\n"
+"* Transaksi dengan data master tidak aktif masih dapat dilihat\n"
+"* Setel data master menjadi tidak aktif jika data master tidak lagi "
+"diperlukan,\n"
+"tetapi data master sudah digunakan pada transaksi"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package_type__code
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type__code
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type_category__code
+msgid ""
+"Master data unique identifier.\n"
+"\n"
+"* Fill with '/' if You do not need unique identifier\n"
+"* Click 'Generate Code' button to automatically assign code.\n"
+"  Sequence template mush be set to perform this action\n"
+"  Only master data with '/' code will be assign automatic code"
+msgstr ""
+"Pengidentifikasi unik data master.\n"
+"\n"
+"* Isi dengan '/' jika Anda tidak memerlukan pengidentifikasi unik\n"
+"* Klik tombol 'Buat Kode' untuk menetapkan kode secara otomatis.\n"
+"  Template penomoran harus disetel untuk melakukan tindakan ini\n"
+"  Hanya data master dengan kode '/' yang akan diberi kode otomatis"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__message_has_error
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__message_has_error
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__message_has_error
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__message_has_error
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__message_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__message_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__message_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__message_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__mixin_partner_contact_id_readonly
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__mixin_partner_contact_id_readonly
+msgid "Mixin Partner - contact_id Readonly"
+msgstr "Mixin Mitra - contact_id Hanya Baca"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__mixin_partner_contact_id_required
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__mixin_partner_contact_id_required
+msgid "Mixin Partner - contact_id Required"
+msgstr "Mixin Mitra - contact_id Wajib"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__mixin_partner_partner_id_readonly
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__mixin_partner_partner_id_readonly
+msgid "Mixin Partner - parnter_id Readonly"
+msgstr "Mixin Mitra - parnter_id Hanya Baca"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__mixin_partner_partner_id_required
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__mixin_partner_partner_id_required
+msgid "Mixin Partner - partner_id Required"
+msgstr "Mixin Mitra - partner_id Wajib"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__mode
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__mode
+msgid "Mode"
+msgstr "Mode"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_add_data_requirement__model_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_configurator__model_name
+msgid "Model"
+msgstr "Model"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__name
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__name
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__need_validation
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__need_validation
+msgid "Need Validation"
+msgstr "Perlu Validasi"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__activity_summary
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__activity_summary
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__activity_summary
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__activity_summary
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__activity_type_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__activity_type_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__activity_type_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__activity_type_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__next_approval_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__next_approval_ids
+msgid "Next Approvals"
+msgstr "Persetujuan Berikutnya"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields.selection,name:ssi_data_requirement_mixin.selection__data_requirement_package__data_requirement_status__not_needed
+#: model:ir.model.fields.selection,name:ssi_data_requirement_mixin.selection__mixin_data_requirement__data_requirement_status__not_needed
+msgid "Not Needed"
+msgstr "Tidak Diperlukan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__note
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__note
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__note
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__note
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah kesalahan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__message_needaction_counter
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__message_needaction_counter
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package_type__message_needaction_counter
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type__message_needaction_counter
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type_category__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__message_has_error_counter
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__message_has_error_counter
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package_type__message_has_error_counter
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type__message_has_error_counter
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type_category__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__message_unread_counter
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__message_unread_counter
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package_type__message_unread_counter
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type__message_unread_counter
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type_category__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_data_requirement_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement
+msgid "Open Data Requirements"
+msgstr "Kebutuhan Data Terbuka"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__partner_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__partner_id
+msgid "Partner"
+msgstr "Mitra"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__company_partner_id
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+"Mitra (res.partner) yang terhubung dengan perusahaan dokumen\n"
+"\n"
+"* Otomatis mengikuti 'company_id.partner_id'.\n"
+"* Digunakan untuk pelaporan/pencetakan dokumen yang memerlukan mitra "
+"tingkat\n"
+"  perusahaan, bukan mitra pengguna penanggung jawab."
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__policy_template_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__policy_template_id
+msgid "Policy Template"
+msgstr "Templat Kebijakan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__reject_ok
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__reject_ok
+msgid ""
+"Reject policy\n"
+"\n"
+"* If active user can see and execute 'Reject' button"
+msgstr ""
+"Kebijakan penolakan\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Tolak'"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__rejected
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__rejected
+msgid "Rejected"
+msgstr "Ditolak"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_document__res_id
+msgid "Related Document ID"
+msgstr "ID Dokumen Terkait"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_document__res_model
+msgid "Related Document Model"
+msgstr "Model Dokumen Terkait"
+
+#. module: ssi_data_requirement_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement_package_view_form
+msgid "Reload Detail"
+msgstr "Muat Ulang Detail"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.ui.menu,name:ssi_data_requirement_mixin.menu_data_requirement_report
+msgid "Report"
+msgstr "Laporan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_add_data_requirement__res_id
+msgid "Res ID"
+msgstr "ID Sumber Daya"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__user_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__user_id
+msgid "Responsible"
+msgstr "Penanggung Jawab"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__activity_user_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__activity_user_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__activity_user_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__activity_user_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna yang Bertanggung Jawab"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__restart_approval_ok
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__restart_approval_ok
+msgid ""
+"Restart approval policy\n"
+"\n"
+"* If active user can see and execute 'Restart Approval' button"
+msgstr ""
+"Kebijakan mulai ulang persetujuan\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Mulai Ulang "
+"Persetujuan'"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__restart_ok
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__restart_ok
+msgid ""
+"Restart policy\n"
+"\n"
+"* If active user can see and execute 'Restart' button"
+msgstr ""
+"Kebijakan mulai ulang\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Mulai Ulang'"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__reviewer_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__reviewer_id
+msgid "Reviewer"
+msgstr "Pemeriksa"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_detail__sequence
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type_detail__sequence
+msgid "Sequence"
+msgstr "Urutan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__open_ok
+msgid ""
+"Start policy\n"
+"\n"
+"* If active user can see and execute 'Start' button"
+msgstr ""
+"Kebijakan mulai\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan mengeksekusi tombol 'Mulai'"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__state
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__state
+msgid "State"
+msgstr "Status"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__activity_state
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__activity_state
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package_type__activity_state
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type__activity_state
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type_category__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo telah berlalu\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas di masa depan."
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__date_submit
+msgid "Submit Date"
+msgstr "Tanggal Pengajuan"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__text_template
+msgid "Text Template"
+msgstr "Templat Teks"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__title
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_configurator__title
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__title
+msgid "Title"
+msgstr "Judul"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__name
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__name
+msgid ""
+"Transaction/document number\n"
+"\n"
+"* Unique indentifer of transaction\n"
+"* Leave '/' to automatically generate number\n"
+"* Change '/' into any number/identifier to manually assign number.\n"
+"  Manual number assignment can be done in 'Draft' state\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign "
+"number.\n"
+"* Transaction with number other than '/' can not be deleted."
+msgstr ""
+"Nomor transaksi/dokumen\n"
+"\n"
+"* Pengenal unik transaksi\n"
+"* Biarkan '/' untuk menghasilkan nomor secara otomatis\n"
+"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara "
+"manual.\n"
+"  Penetapan nomor manual dapat dilakukan pada status 'Draft'\n"
+"  Hanya pengguna dengan kebijakan 'Dapat Menetapkan Nomor Manual' yang dapat "
+"menetapkan nomor secara manual.\n"
+"* Transaksi dengan nomor selain '/' tidak dapat dihapus."
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_add_data_requirement__type_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__type_id
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__type_id
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.data_requirement_view_search
+msgid "Type"
+msgstr "Jenis"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package_type__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type_category__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada catatan."
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.ui.menu,name:ssi_data_requirement_mixin.data_requirement_package_type_menu
+#: model:ir.ui.menu,name:ssi_data_requirement_mixin.data_requirement_type_menu
+msgid "Types"
+msgstr "Jenis"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__url
+#: model:ir.model.fields.selection,name:ssi_data_requirement_mixin.selection__data_requirement__mode__url
+#: model:ir.model.fields.selection,name:ssi_data_requirement_mixin.selection__data_requirement_type__mode__url
+msgid "URL"
+msgstr "URL"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__message_unread
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__message_unread
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__message_unread
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__message_unread
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__message_unread
+msgid "Unread Messages"
+msgstr "Pesan Belum Dibaca"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan Belum Dibaca"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__upload_url
+msgid "Upload URL"
+msgstr "URL Unggah"
+
+#. module: ssi_data_requirement_mixin
+#: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_package_user_group
+#: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_user_group
+msgid "User"
+msgstr "Pengguna"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__user_id
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__user_id
+msgid ""
+"User that responsible for document\n"
+"\n"
+"* Create user can be different with responsible user\n"
+"* Automatically filled with user that initiate document creation.\n"
+"  Default responsible can be changed."
+msgstr ""
+"Pengguna yang bertanggung jawab atas dokumen\n"
+"\n"
+"* Pembuat dapat berbeda dengan penanggung jawab\n"
+"* Otomatis diisi dengan pengguna yang memulai pembuatan dokumen.\n"
+"  Penanggung jawab default dapat diubah."
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__reviewer_id
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__reviewer_id
+msgid ""
+"User that responsible to review document\n"
+"\n"
+"* Unless it configured to approve reviewer does not equal to approver"
+msgstr ""
+"Pengguna yang bertanggung jawab meninjau dokumen\n"
+"\n"
+"* Kecuali dikonfigurasi, peninjau tidak sama dengan penyetuju"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__active_approver_user_ids
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__active_approver_user_ids
+msgid "Users that can approve/reject document"
+msgstr "Pengguna yang dapat menyetujui/menolak dokumen"
+
+#. module: ssi_data_requirement_mixin
+#: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_package_validator_group
+#: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_validator_group
+msgid "Validator"
+msgstr "Validator"
+
+#. module: ssi_data_requirement_mixin
+#: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_package_viewer_group
+#: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_viewer_group
+msgid "Viewer"
+msgstr "Pelihat"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__website_message_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package__website_message_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_package_type__website_message_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type__website_message_ids
+#: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement_type_category__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__website_message_ids
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__website_message_ids
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package_type__website_message_ids
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type__website_message_ids
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_type_category__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_data_requirement_mixin
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement__state
+#: model:ir.model.fields,help:ssi_data_requirement_mixin.field_data_requirement_package__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
+msgstr ""
+"Status alur kerja dokumen\n"
+"\n"
+"* 'draft' adalah satu-satunya status dasar yang disediakan mixin ini.\n"
+"* Status lain (mis. confirmed, done, cancel) ditambahkan oleh modul mixin\n"
+"  turunan (seperti mixin confirm/done/cancel) melalui 'selection_add'."
+
+#. module: ssi_data_requirement_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.add_data_requirement_view_form
+msgid "or"
+msgstr "atau"

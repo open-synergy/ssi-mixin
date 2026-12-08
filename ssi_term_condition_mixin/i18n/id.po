@@ -1,0 +1,328 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_term_condition_mixin
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc__allowed_tnc_template_ids
+msgid "Allowed T&C Templates"
+msgstr "Templat S&K yang Diizinkan"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_clause__name
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_clause__name
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_clause__name
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_template_view_form
+msgid "Clause"
+msgstr "Klausul"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc__tnc_clause_ids
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_section__clause_ids
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__clause_ids
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__clause_ids
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_section__clause_ids
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_page
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_section_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_template_section_view_form
+msgid "Clauses"
+msgstr "Klausul"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__company_id
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_term_condition_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_template_view_form
+msgid "Computation"
+msgstr "Perhitungan"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__computation_method
+msgid "Computation Method"
+msgstr "Metode Perhitungan"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_clause__content
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_clause__content
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__content
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_clause__content
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_clause_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_clause_view_form2
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_section_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_template_clause2_form
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_template_clause_form
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_template_section_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_template_view_form
+msgid "Content"
+msgstr "Isi"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_clause__create_uid
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__create_uid
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__create_uid
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_clause__create_uid
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_section__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_clause__create_date
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__create_date
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__create_date
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_clause__create_date
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_section__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc__display_name
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_clause__display_name
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_section__display_name
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_clause__display_name
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__display_name
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__display_name
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_clause__display_name
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_section__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__tnc_object_id
+msgid "Document ID"
+msgstr "ID Dokumen"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__tnc_object_reference
+msgid "Document Reference"
+msgstr "Referensi Dokumen"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__model_id
+msgid "Document Type"
+msgstr "Jenis Dokumen"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__domain
+#: model:ir.model.fields.selection,name:ssi_term_condition_mixin.selection__tnc_template__computation_method__use_domain
+msgid "Domain"
+msgstr "Domain"
+
+#. module: ssi_term_condition_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_template_view_search
+msgid "Domain Based Computation"
+msgstr "Perhitungan Berdasarkan Domain"
+
+#. module: ssi_term_condition_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_page
+msgid "Generate T&C"
+msgstr "Buat S&K"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc__id
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_clause__id
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_section__id
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_clause__id
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__id
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__id
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_clause__id
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_section__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc____last_update
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_clause____last_update
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_section____last_update
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_clause____last_update
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section____last_update
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template____last_update
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_clause____last_update
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_section____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_clause__write_uid
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__write_uid
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__write_uid
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_clause__write_uid
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_section__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_clause__write_date
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__write_date
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__write_date
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_clause__write_date
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_section__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model,name:ssi_term_condition_mixin.model_mixin_tnc_clause
+msgid "Mixin - Terms and Condition Clause"
+msgstr "Mixin - Klausul Syarat dan Ketentuan"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model,name:ssi_term_condition_mixin.model_mixin_tnc_section
+msgid "Mixin - Terms and Condition Section"
+msgstr "Mixin - Bagian Syarat dan Ketentuan"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__model_name
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__model
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_template_view_search
+msgid "Model"
+msgstr "Model"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__note
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_template_view_form
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_term_condition_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_template_view_search
+msgid "Python Based Computation"
+msgstr "Perhitungan Berbasis Python"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__python_code
+#: model:ir.model.fields.selection,name:ssi_term_condition_mixin.selection__tnc_template__computation_method__use_python
+msgid "Python Code"
+msgstr "Kode Python"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_clause__raw_content
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_section__raw_content
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_clause__raw_content
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__raw_content
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_clause__raw_content
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_section__raw_content
+msgid "Raw Content"
+msgstr "Isi Mentah"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__model_id
+msgid "Referenced Model"
+msgstr "Model yang Direferensikan"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_clause__section_id
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_section__name
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_clause__section_id
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__name
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_clause__section_id
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_section__name
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_template_view_form
+msgid "Section"
+msgstr "Bagian"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__section_ids
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_page
+msgid "Sections"
+msgstr "Bagian"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_clause__sequence
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_section__sequence
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_clause__sequence
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__sequence
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template__sequence
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_clause__sequence
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_section__sequence
+msgid "Sequence"
+msgstr "Urutan"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc__tnc_section_ids
+msgid "T&C Section"
+msgstr "Bagian S&K"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model,name:ssi_term_condition_mixin.model_tnc_template
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc__tnc_template_id
+msgid "T&C Template"
+msgstr "Templat S&K"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model,name:ssi_term_condition_mixin.model_tnc_template_clause
+msgid "T&C Template Clause"
+msgstr "Klausul Templat S&K"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model,name:ssi_term_condition_mixin.model_tnc_template_section
+msgid "T&C Template Section"
+msgstr "Bagian Templat S&K"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.actions.act_window,name:ssi_term_condition_mixin.tnc_template_action
+msgid "T&C Templates"
+msgstr "Templat S&K"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_section__template_id
+msgid "Template"
+msgstr "Templat"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.ui.menu,name:ssi_term_condition_mixin.tnc_template_menu
+msgid "Templates"
+msgstr "Templat"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.ui.menu,name:ssi_term_condition_mixin.menu_tnc_header
+#: model_terms:ir.ui.view,arch_db:ssi_term_condition_mixin.tnc_page
+msgid "Terms & Conditions"
+msgstr "Syarat & Ketentuan"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model,name:ssi_term_condition_mixin.model_tnc_clause
+msgid "Terms and Condition Clause"
+msgstr "Klausul Syarat dan Ketentuan"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model,name:ssi_term_condition_mixin.model_tnc_section
+msgid "Terms and Condition Section"
+msgstr "Bagian Syarat dan Ketentuan"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model,name:ssi_term_condition_mixin.model_mixin_tnc
+msgid "Terms and Conditions Mixin"
+msgstr "Mixin Syarat dan Ketentuan"
+
+#. module: ssi_term_condition_mixin
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_clause__title
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_mixin_tnc_section__title
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_clause__title
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_section__title
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_clause__title
+#: model:ir.model.fields,field_description:ssi_term_condition_mixin.field_tnc_template_section__title
+msgid "Title"
+msgstr "Judul"
