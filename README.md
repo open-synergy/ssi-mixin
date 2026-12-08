@@ -23,9 +23,9 @@ addon | version | maintainers | summary
 [ssi_backend_mixin](ssi_backend_mixin/) | 14.0.1.0.0 |  | Backend Mixin
 [ssi_company_currency_mixin](ssi_company_currency_mixin/) | 14.0.1.1.0 |  | Company Currency Mixin
 [ssi_currency_mixin](ssi_currency_mixin/) | 14.0.1.2.0 |  | Currency Mixin
-[ssi_custom_information_mixin](ssi_custom_information_mixin/) | 14.0.3.2.2 |  | Custom Information Mixin
-[ssi_data_requirement_mixin](ssi_data_requirement_mixin/) | 14.0.3.9.0 |  | Data Requirement Mixin
-[ssi_data_requirement_mixin_operating_unit](ssi_data_requirement_mixin_operating_unit/) | 14.0.1.1.0 |  | Data Requirement Mixin + Operating Unit
+[ssi_custom_information_mixin](ssi_custom_information_mixin/) | 14.0.3.2.3 |  | Custom Information Mixin
+[ssi_data_requirement_mixin](ssi_data_requirement_mixin/) | 14.0.3.9.1 |  | Data Requirement Mixin
+[ssi_data_requirement_mixin_operating_unit](ssi_data_requirement_mixin_operating_unit/) | 14.0.1.1.1 |  | Data Requirement Mixin + Operating Unit
 [ssi_decorator](ssi_decorator/) | 14.0.1.5.1 |  | SSI - Decorator
 [ssi_duration_mixin](ssi_duration_mixin/) | 14.0.2.1.0 |  | Duration Mixin
 [ssi_field_date_callable_attribute](ssi_field_date_callable_attribute/) | 14.0.1.1.0 |  | Custom Date Field With Callable Attribute
@@ -56,7 +56,7 @@ addon | version | maintainers | summary
 [ssi_state_change_history_mixin](ssi_state_change_history_mixin/) | 14.0.1.2.1 |  | State Change History Mixin
 [ssi_status_check_mixin](ssi_status_check_mixin/) | 14.0.2.4.7 |  | Status Check Mixin
 [ssi_tag_mixin](ssi_tag_mixin/) | 14.0.1.0.0 |  | Tag Mixin
-[ssi_term_condition_mixin](ssi_term_condition_mixin/) | 14.0.1.2.0 |  | Terms and Conditions Mixin
+[ssi_term_condition_mixin](ssi_term_condition_mixin/) | 14.0.1.2.1 |  | Terms and Conditions Mixin
 [ssi_transaction_cancel_mixin](ssi_transaction_cancel_mixin/) | 14.0.1.14.1 |  | Transaction Mixin - Cancel State
 [ssi_transaction_confirm_mixin](ssi_transaction_confirm_mixin/) | 14.0.2.11.1 |  | Transaction Mixin - Waiting for Approval State
 [ssi_transaction_date_due_mixin](ssi_transaction_date_due_mixin/) | 14.0.1.0.1 |  | Transaction Mixin - Date Due
