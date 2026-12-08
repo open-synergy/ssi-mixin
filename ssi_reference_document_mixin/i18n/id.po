@@ -1,0 +1,509 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_reference_document_mixin
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 00:00+0000\n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__message_needaction
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__message_needaction
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__message_needaction
+msgid "Action Needed"
+msgstr "Tindakan Diperlukan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__active
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__active
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__activity_ids
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__activity_ids
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__activity_state
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__activity_state
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.ui.menu,name:ssi_reference_document_mixin.reference_document_category_menu
+msgid "Categories"
+msgstr "Kategori"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__category_id
+msgid "Category"
+msgstr "Kategori"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__code
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__code
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__create_uid
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__create_uid
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__create_date
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__create_date
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_mixin_reference_document__display_name
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__display_name
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__display_name
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_reference_document_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_reference_document_mixin.reference_document_set_view_form
+msgid "Documents"
+msgstr "Dokumen"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document__activity_type_icon
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_category__activity_type_icon
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_set__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome mis. fa-tasks"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_mixin_reference_document__id
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__id
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__id
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_reference_document_mixin
+#: model:reference_document_category,name:ssi_reference_document_mixin.reference_document_category1
+msgid "IFRS - (test)"
+msgstr "IFRS - (uji)"
+
+#. module: ssi_reference_document_mixin
+#: model:reference_document,name:ssi_reference_document_mixin.ifrs_1
+msgid ""
+"IFRS 1 - First-time Adoption of International Financial Reporting Standards "
+"- (test)"
+msgstr ""
+"IFRS 1 - Penerapan Pertama Kali Standar Pelaporan Keuangan Internasional - "
+"(uji)"
+
+#. module: ssi_reference_document_mixin
+#: model:reference_document,name:ssi_reference_document_mixin.ifrs_2
+msgid "IFRS 2 - Share-based Payment - (test)"
+msgstr "IFRS 2 - Pembayaran Berbasis Saham - (uji)"
+
+#. module: ssi_reference_document_mixin
+#: model:reference_document,name:ssi_reference_document_mixin.ifrs_3
+msgid "IFRS 3 - Business Combinations - (test)"
+msgstr "IFRS 3 - Kombinasi Bisnis - (uji)"
+
+#. module: ssi_reference_document_mixin
+#: model:reference_document_category,name:ssi_reference_document_mixin.reference_document_category2
+msgid "ISA - (test)"
+msgstr "ISA - (uji)"
+
+#. module: ssi_reference_document_mixin
+#: model:reference_document,name:ssi_reference_document_mixin.isa_200
+msgid ""
+"ISA 200 - Overall Objectives of the Independent Auditor and the Conduct of "
+"an Audit inAccordance with International Standards on Auditing - (test)"
+msgstr ""
+"ISA 200 - Tujuan Keseluruhan Auditor Independen dan Pelaksanaan Audit "
+"Berdasarkan Standar Audit Internasional - (uji)"
+
+#. module: ssi_reference_document_mixin
+#: model:reference_document,name:ssi_reference_document_mixin.isa_210
+msgid "ISA 210 - Agreeing the Terms of Audit Engagements - (test)"
+msgstr "ISA 210 - Persetujuan atas Syarat-Syarat Perikatan Audit - (uji)"
+
+#. module: ssi_reference_document_mixin
+#: model:reference_document,name:ssi_reference_document_mixin.isa_220
+msgid "ISA 220 - Quality Control for an Audit of Financial Statements - (test)"
+msgstr "ISA 220 - Pengendalian Mutu untuk Audit atas Laporan Keuangan - (uji)"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document__activity_exception_icon
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_category__activity_exception_icon
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_set__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menunjukkan aktivitas pengecualian."
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document__message_needaction
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document__message_unread
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_category__message_needaction
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_category__message_unread
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_set__message_needaction
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_set__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document__message_has_error
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_category__message_has_error
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_set__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan memiliki kesalahan pengiriman."
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__message_is_follower
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__message_is_follower
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_mixin_reference_document____last_update
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document____last_update
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category____last_update
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__write_uid
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__write_uid
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__write_date
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__write_date
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document__active
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_category__active
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_set__active
+msgid ""
+"Master data status\n"
+"\n"
+"* Inactive data can not be selected when creating new transaction\n"
+"* Transaction with inactive master data can still be viewed\n"
+"* Set master data as inactive if master data no longger needed,\n"
+"but master data already used on transaction"
+msgstr ""
+"Status data master\n"
+"\n"
+"* Data tidak aktif tidak dapat dipilih saat membuat transaksi baru\n"
+"* Transaksi dengan data master tidak aktif masih dapat dilihat\n"
+"* Setel data master menjadi tidak aktif jika data master tidak lagi "
+"diperlukan,\n"
+"tetapi data master sudah digunakan pada transaksi"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document__code
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_category__code
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_set__code
+msgid ""
+"Master data unique identifier.\n"
+"\n"
+"* Fill with '/' if You do not need unique identifier\n"
+"* Click 'Generate Code' button to automatically assign code.\n"
+"  Sequence template mush be set to perform this action\n"
+"  Only master data with '/' code will be assign automatic code"
+msgstr ""
+"Pengidentifikasi unik data master.\n"
+"\n"
+"* Isi dengan '/' jika Anda tidak memerlukan pengidentifikasi unik\n"
+"* Klik tombol 'Buat Kode' untuk menetapkan kode secara otomatis.\n"
+"  Template penomoran harus disetel untuk melakukan tindakan ini\n"
+"  Hanya data master dengan kode '/' yang akan diberi kode otomatis"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__message_has_error
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__message_has_error
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__message_ids
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__message_ids
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__name
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__name
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__activity_summary
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__activity_summary
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__activity_type_id
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__activity_type_id
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__note
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__note
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah kesalahan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document__message_needaction_counter
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_category__message_needaction_counter
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_set__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document__message_has_error_counter
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_category__message_has_error_counter
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_set__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document__message_unread_counter
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_category__message_unread_counter
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_set__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model,name:ssi_reference_document_mixin.model_reference_document
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_mixin_reference_document__reference_document_ids
+#: model:ir.ui.menu,name:ssi_reference_document_mixin.menu_reference_document
+msgid "Reference Document"
+msgstr "Dokumen Rujukan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.actions.act_window,name:ssi_reference_document_mixin.reference_document_set_action
+msgid "Reference Document Categories"
+msgstr "Kategori Dokumen Rujukan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model,name:ssi_reference_document_mixin.model_reference_document_category
+msgid "Reference Document Category"
+msgstr "Kategori Dokumen Rujukan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model,name:ssi_reference_document_mixin.model_mixin_reference_document
+msgid "Reference Document Mixin"
+msgstr "Mixin Dokumen Rujukan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model,name:ssi_reference_document_mixin.model_reference_document_set
+msgid "Reference Document Set"
+msgstr "Set Dokumen Rujukan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_mixin_reference_document__reference_document_set_ids
+msgid "Reference Document Sets"
+msgstr "Set Dokumen Rujukan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.actions.act_window,name:ssi_reference_document_mixin.reference_document_category_action
+msgid "Reference Document Types"
+msgstr "Jenis Dokumen Rujukan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.actions.act_window,name:ssi_reference_document_mixin.reference_document_action
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__reference_document_ids
+#: model:ir.ui.menu,name:ssi_reference_document_mixin.reference_document_menu
+#: model_terms:ir.ui.view,arch_db:ssi_reference_document_mixin.reference_document
+msgid "Reference Documents"
+msgstr "Dokumen Rujukan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__activity_user_id
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__activity_user_id
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna yang Bertanggung Jawab"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__sequence
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__sequence
+msgid "Sequence"
+msgstr "Urutan"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.ui.menu,name:ssi_reference_document_mixin.reference_document_set_menu
+msgid "Sets"
+msgstr "Set"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document__activity_state
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_category__activity_state
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_set__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo telah berlalu\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas di masa depan."
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_category__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_set__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada catatan."
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__url
+msgid "URL"
+msgstr "URL"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__message_unread
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__message_unread
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__message_unread
+msgid "Unread Messages"
+msgstr "Pesan Belum Dibaca"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan Belum Dibaca"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__website_message_ids
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__website_message_ids
+#: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_reference_document_mixin
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document__website_message_ids
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_category__website_message_ids
+#: model:ir.model.fields,help:ssi_reference_document_mixin.field_reference_document_set__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
