@@ -1,0 +1,547 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_custom_information_mixin
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_category__active
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option__active
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option_set__active
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_property__active
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__allowed_option_ids
+msgid "Allowed Options"
+msgstr "Opsi yang Diizinkan"
+
+#. module: ssi_custom_information_mixin
+#: model:custom_info.property,name:ssi_custom_information_mixin.prop_haters
+msgid "Amount of people that hates him/her for being so smart"
+msgstr "Jumlah orang yang membencinya karena terlalu pintar"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.constraint,message:ssi_custom_information_mixin.constraint_custom_info_template_detail_template_property
+msgid "Another Property with that name exists for that Template."
+msgstr "Properti lain dengan nama tersebut sudah ada pada templat ini."
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.constraint,message:ssi_custom_information_mixin.constraint_custom_info_template_name_model
+msgid "Another template with that name exists for that model."
+msgstr "Templat lain dengan nama tersebut sudah ada untuk model ini."
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model,name:ssi_custom_information_mixin.model_custom_info_option
+msgid "Available options for a custom property"
+msgstr "Opsi yang tersedia untuk properti kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:custom_info.property,name:ssi_custom_information_mixin.prop_avg_note
+msgid "Average note on all subjects"
+msgstr "Nilai rata-rata seluruh mata pelajaran"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.ui.menu,name:ssi_custom_information_mixin.custom_info_category_menu
+msgid "Categories"
+msgstr "Kategori"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model,name:ssi_custom_information_mixin.model_custom_info_category
+msgid "Categorize custom info properties"
+msgstr "Mengelompokkan properti informasi kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template_detail__category_id
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__category_id
+msgid "Category"
+msgstr "Kategori"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_category__code
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option__code
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option_set__code
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_property__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__company_id
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_custom_information_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_custom_information_mixin.custom_info_template_form
+msgid "Computation"
+msgstr "Perhitungan"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__computation_method
+msgid "Computation Method"
+msgstr "Metode Perhitungan"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_category__create_uid
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option__create_uid
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option_set__create_uid
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_property__create_uid
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__create_uid
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template_detail__create_uid
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_category__create_date
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option__create_date
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option_set__create_date
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_property__create_date
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__create_date
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template_detail__create_date
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_custom_information_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_custom_information_mixin.custom_information_page
+msgid "Custom Info"
+msgstr "Informasi Kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.ui.menu,name:ssi_custom_information_mixin.menu_custom_information
+#: model_terms:ir.ui.view,arch_db:ssi_custom_information_mixin.custom_information_page
+msgid "Custom Information"
+msgstr "Informasi Kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.actions.act_window,name:ssi_custom_information_mixin.custom_info_category_action
+msgid "Custom Information Categories"
+msgstr "Kategori Informasi Kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.actions.act_window,name:ssi_custom_information_mixin.custom_info_option_set_action
+msgid "Custom Information Option Sets"
+msgstr "Kumpulan Opsi Informasi Kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.actions.act_window,name:ssi_custom_information_mixin.custom_info_option_action
+msgid "Custom Information Options"
+msgstr "Opsi Informasi Kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.actions.act_window,name:ssi_custom_information_mixin.custom_info_property_action
+msgid "Custom Information Properties"
+msgstr "Properti Informasi Kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_mixin_custom_info__custom_info_template_id
+msgid "Custom Information Template"
+msgstr "Templat Informasi Kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model,name:ssi_custom_information_mixin.model_custom_info_template_detail
+msgid "Custom Information Template Detail"
+msgstr "Detail Templat Informasi Kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.actions.act_window,name:ssi_custom_information_mixin.custom_info_template_action
+msgid "Custom Information Templates"
+msgstr "Templat Informasi Kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_mixin_custom_info__custom_info_ids
+msgid "Custom Properties"
+msgstr "Properti Kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model,name:ssi_custom_information_mixin.model_custom_info_property
+msgid "Custom information property"
+msgstr "Properti informasi kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model,name:ssi_custom_information_mixin.model_custom_info_template
+msgid "Custom information template"
+msgstr "Templat informasi kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model,name:ssi_custom_information_mixin.model_custom_info_value
+msgid "Custom information value"
+msgstr "Nilai informasi kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields.selection,name:ssi_custom_information_mixin.selection__custom_info_property__field_type__date
+msgid "Date"
+msgstr "Tanggal"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__value_date
+msgid "Date value"
+msgstr "Nilai tanggal"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields.selection,name:ssi_custom_information_mixin.selection__custom_info_property__field_type__datetime
+msgid "Datetime"
+msgstr "Tanggal dan Waktu"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__value_datetime
+msgid "Datetime value"
+msgstr "Nilai tanggal dan waktu"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields.selection,name:ssi_custom_information_mixin.selection__custom_info_property__field_type__float
+msgid "Decimal number"
+msgstr "Bilangan desimal"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__value_float
+msgid "Decimal number value"
+msgstr "Nilai bilangan desimal"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__detail_ids
+#: model_terms:ir.ui.view,arch_db:ssi_custom_information_mixin.custom_info_template_form
+msgid "Details"
+msgstr "Detail"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_category__display_name
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option__display_name
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option_set__display_name
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_property__display_name
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__display_name
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template_detail__display_name
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__display_name
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_mixin_custom_info__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_custom_information_mixin
+#: model:custom_info.property,name:ssi_custom_information_mixin.prop_smartypants
+msgid "Does he/she believe he/she is the smartest person on earth?"
+msgstr "Apakah ia merasa dirinya orang paling pintar di dunia?"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__domain
+#: model:ir.model.fields.selection,name:ssi_custom_information_mixin.selection__custom_info_template__computation_method__use_domain
+msgid "Domain"
+msgstr "Domain"
+
+#. module: ssi_custom_information_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_custom_information_mixin.custom_info_template_search
+msgid "Domain Based Computation"
+msgstr "Perhitungan Berdasarkan Domain"
+
+#. module: ssi_custom_information_mixin
+#: code:addons/ssi_custom_information_mixin/models/mixin_custom_info.py:0
+#, python-format
+msgid ""
+"Error evaluating conditions.\n"
+" %s"
+msgstr ""
+"Kesalahan saat mengevaluasi kondisi.\n"
+" %s"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__field_name
+msgid "Field Name"
+msgstr "Nama Field"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_property__field_type
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__field_type
+msgid "Field Type"
+msgstr "Jenis Field"
+
+#. module: ssi_custom_information_mixin
+#: model:custom_info.category,name:ssi_custom_information_mixin.cat_gaming
+msgid "Gaming"
+msgstr "Bermain Gim"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_category__id
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option__id
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option_set__id
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_property__id
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__id
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template_detail__id
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__id
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_mixin_custom_info__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model,name:ssi_custom_information_mixin.model_mixin_custom_info
+msgid "Inheritable abstract model to add custom info in any model"
+msgstr ""
+"Model abstrak yang dapat diwarisi untuk menambahkan informasi kustom pada "
+"model apa pun"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_category____last_update
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option____last_update
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option_set____last_update
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_property____last_update
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template____last_update
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template_detail____last_update
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value____last_update
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_mixin_custom_info____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_category__write_uid
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option__write_uid
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option_set__write_uid
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_property__write_uid
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__write_uid
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template_detail__write_uid
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_category__write_date
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option__write_date
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option_set__write_date
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_property__write_date
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__write_date
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template_detail__write_date
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_custom_information_mixin
+#: model:custom_info.option,name:ssi_custom_information_mixin.opt_food
+msgid "Loves junk food"
+msgstr "Menyukai makanan cepat saji"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__model
+#: model_terms:ir.ui.view,arch_db:ssi_custom_information_mixin.custom_info_template_search
+msgid "Model"
+msgstr "Model"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields.selection,name:ssi_custom_information_mixin.selection__custom_info_property__field_type__ids
+msgid "Multiple Selection"
+msgstr "Pilihan Ganda"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__value_ids
+msgid "Multiple Selection value"
+msgstr "Nilai pilihan ganda"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_category__name
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option__name
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option_set__name
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_property__name
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__name
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_custom_information_mixin
+#: model:custom_info.property,name:ssi_custom_information_mixin.prop_teacher
+msgid "Name of his/her teacher"
+msgstr "Nama gurunya"
+
+#. module: ssi_custom_information_mixin
+#: model:custom_info.option,name:ssi_custom_information_mixin.opt_videogames
+msgid "Needs Videogame"
+msgstr "Membutuhkan Gim Video"
+
+#. module: ssi_custom_information_mixin
+#: code:addons/ssi_custom_information_mixin/models/custom_info_value.py:0
+#, python-format
+msgid "No"
+msgstr "Tidak"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_category__note
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option__note
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option_set__note
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_property__note
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__note
+#: model_terms:ir.ui.view,arch_db:ssi_custom_information_mixin.custom_info_category_form
+#: model_terms:ir.ui.view,arch_db:ssi_custom_information_mixin.custom_info_option_form
+#: model_terms:ir.ui.view,arch_db:ssi_custom_information_mixin.custom_info_option_set_form
+#: model_terms:ir.ui.view,arch_db:ssi_custom_information_mixin.custom_info_property_form
+#: model_terms:ir.ui.view,arch_db:ssi_custom_information_mixin.custom_info_template_form
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_property__option_set_id
+msgid "Option Set"
+msgstr "Kumpulan Opsi"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.ui.menu,name:ssi_custom_information_mixin.custom_info_option_set_menu
+msgid "Option Sets"
+msgstr "Kumpulan Opsi"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model,name:ssi_custom_information_mixin.model_custom_info_option_set
+msgid "Option Sets for Custom Information"
+msgstr "Kumpulan Opsi untuk Informasi Kustom"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option_set__option_ids
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_property__option_ids
+#: model:ir.ui.menu,name:ssi_custom_information_mixin.custom_info_option_menu
+#: model_terms:ir.ui.view,arch_db:ssi_custom_information_mixin.custom_info_option_set_form
+msgid "Options"
+msgstr "Opsi"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.ui.menu,name:ssi_custom_information_mixin.custom_info_property_menu
+msgid "Properties"
+msgstr "Properti"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template_detail__property_id
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__property_id
+msgid "Property"
+msgstr "Properti"
+
+#. module: ssi_custom_information_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_custom_information_mixin.custom_info_template_search
+msgid "Python Based Computation"
+msgstr "Perhitungan Berbasis Python"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__python_code
+#: model:ir.model.fields.selection,name:ssi_custom_information_mixin.selection__custom_info_template__computation_method__use_python
+msgid "Python Code"
+msgstr "Kode Python"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__model_id
+msgid "Referenced Model"
+msgstr "Model yang Direferensikan"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__res_id
+msgid "Related Document ID"
+msgstr "ID Dokumen Terkait"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__model
+msgid "Related Document Model"
+msgstr "Model Dokumen Terkait"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields.selection,name:ssi_custom_information_mixin.selection__custom_info_property__field_type__id
+msgid "Selection"
+msgstr "Pilihan"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__value_id
+msgid "Selection value"
+msgstr "Nilai pilihan"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_category__sequence
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template__sequence
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template_detail__sequence
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__sequence
+msgid "Sequence"
+msgstr "Urutan"
+
+#. module: ssi_custom_information_mixin
+#: model:custom_info.category,name:ssi_custom_information_mixin.cat_statics
+msgid "Statistics"
+msgstr "Statistik"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,help:ssi_custom_information_mixin.field_custom_info_value__field_name
+msgid "Technical name of the field where the value is stored."
+msgstr "Nama teknis field tempat nilai disimpan."
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_template_detail__template_id
+#: model_terms:ir.ui.view,arch_db:ssi_custom_information_mixin.custom_information_page
+msgid "Template"
+msgstr "Templat"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__detail_id
+msgid "Template Detail"
+msgstr "Detail Templat"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.ui.menu,name:ssi_custom_information_mixin.custom_info_template_menu
+msgid "Templates"
+msgstr "Templat"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields.selection,name:ssi_custom_information_mixin.selection__custom_info_property__field_type__str
+msgid "Text"
+msgstr "Teks"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__value_str
+msgid "Text value"
+msgstr "Nilai teks"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__value
+#: model_terms:ir.ui.view,arch_db:ssi_custom_information_mixin.custom_info_value_form
+msgid "Value"
+msgstr "Nilai"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,help:ssi_custom_information_mixin.field_custom_info_value__value
+msgid "Value, always converted to/from the typed field."
+msgstr "Nilai, selalu dikonversi dari/ke field bertipe."
+
+#. module: ssi_custom_information_mixin
+#: model:custom_info.option_set,name:ssi_custom_information_mixin.optset_weak
+msgid "Weakness"
+msgstr "Kelemahan"
+
+#. module: ssi_custom_information_mixin
+#: model:custom_info.property,name:ssi_custom_information_mixin.prop_weaknesses
+msgid "What weaknesses does he/she have?"
+msgstr "Apa saja kelemahannya?"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields.selection,name:ssi_custom_information_mixin.selection__custom_info_property__field_type__int
+msgid "Whole number"
+msgstr "Bilangan bulat"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__value_int
+msgid "Whole number value"
+msgstr "Nilai bilangan bulat"
+
+#. module: ssi_custom_information_mixin
+#: code:addons/ssi_custom_information_mixin/models/custom_info_value.py:0
+#, python-format
+msgid "Yes"
+msgstr "Ya"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields.selection,name:ssi_custom_information_mixin.selection__custom_info_property__field_type__bool
+msgid "Yes/No"
+msgstr "Ya/Tidak"
+
+#. module: ssi_custom_information_mixin
+#: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__value_bool
+msgid "Yes/No value"
+msgstr "Nilai ya/tidak"
