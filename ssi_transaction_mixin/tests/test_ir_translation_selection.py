@@ -2,9 +2,13 @@
 # Copyright 2026 PT. Simetri Sinergi Indonesia
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
+from unittest.mock import patch
+
 from odoo_yaml_test import YamlTransactionCase
 
 from odoo.tests import tagged
+
+from odoo.addons.ssi_transaction_mixin.models import ir_translation
 
 LANG = "id_ID"
 TRANS_NAME = "ir.model.fields.selection,name"
@@ -23,6 +27,9 @@ class TestIrTranslationSelection(YamlTransactionCase):
         super().setUp()
         self.env["res.lang"]._activate_lang(LANG)
         self.translation = self.env["ir.translation"]
+        dbname = self.env.cr.dbname
+        ir_translation._PENDING_COPY_LANGS.pop(dbname, None)
+        self.addCleanup(ir_translation._PENDING_COPY_LANGS.pop, dbname, None)
         self.donor = self.env.ref(
             "ssi_transaction_mixin.selection__mixin_transaction__state__draft"
         )
@@ -148,3 +155,54 @@ class TestIrTranslationSelection(YamlTransactionCase):
         self._find_translation(self.target, lang).unlink()
         self.translation._load_module_terms(["ssi_transaction_mixin"], [lang])
         self.assertEqual(self._label(lang), "Brouillon-Donor")
+
+    def test_05_deferred_copy_runs_once(self):
+        """Copy is deferred while loading and runs once in the hook.
+
+        Pure Python -- trigger P6 (L-15: call counts need a mock).
+        """
+        model = type(self.translation)
+        with patch.object(self.env.registry, "ready", False), patch.object(
+            model, "_ssi_copy_inherited_selection_terms", autospec=True
+        ) as copy:
+            for module in ("module_a", "module_b", "module_c"):
+                self.translation._load_module_terms([module], ["id_ID"])
+                self.translation._load_module_terms([module], ["fr_FR"])
+            self.assertEqual(copy.call_count, 0)
+        with patch.object(
+            model, "_ssi_copy_inherited_selection_terms", autospec=True
+        ) as copy:
+            self.translation._register_hook()
+            self.assertEqual(copy.call_count, 1)
+            self.assertEqual(copy.call_args[0][1], ["fr_FR", "id_ID"])
+            self.translation._register_hook()
+            self.assertEqual(copy.call_count, 1)
+
+    def test_06_deferred_copy_fills_target(self):
+        """The deferred copy fills a target translation in the hook.
+
+        Pure Python -- trigger P1 (L-01).
+        """
+        lang = "fr_FR"
+        self.env["res.lang"]._activate_lang(lang)
+        self._set_translation(self.donor, "Brouillon-Donor", lang)
+        self._find_translation(self.target, lang).unlink()
+        with patch.object(self.env.registry, "ready", False):
+            self.translation._load_module_terms(["ssi_transaction_mixin"], [lang])
+        self.assertNotEqual(self._label(lang), "Brouillon-Donor")
+        self.translation._register_hook()
+        self.assertEqual(self._label(lang), "Brouillon-Donor")
+
+    def test_07_only_en_us_not_deferred(self):
+        """A load with only ``en_US`` records nothing to copy.
+
+        Pure Python -- trigger P6 (L-15).
+        """
+        model = type(self.translation)
+        with patch.object(self.env.registry, "ready", False):
+            self.translation._load_module_terms(["module_a"], ["en_US"])
+        with patch.object(
+            model, "_ssi_copy_inherited_selection_terms", autospec=True
+        ) as copy:
+            self.translation._register_hook()
+            self.assertEqual(copy.call_count, 0)

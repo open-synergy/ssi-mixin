@@ -49,6 +49,8 @@ Known issues / Roadmap
   inheriting models that declare the same field, value and source label and
   have no translation yet. Existing translations are never overwritten, and
   no per-module entries are needed in the ``.po`` files of concrete modules.
+  While modules are installed or upgraded, the copy is deferred and runs only
+  once, at the end of the module loading process.
   Existing instances are fixed by upgrading the module.
 
 Bug Tracker
