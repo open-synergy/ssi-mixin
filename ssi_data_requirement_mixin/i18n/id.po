@@ -1339,7 +1339,7 @@ msgstr "Validator"
 #: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_package_viewer_group
 #: model:res.groups,name:ssi_data_requirement_mixin.data_requirement_viewer_group
 msgid "Viewer"
-msgstr "Pelihat"
+msgstr "Peninjau"
 
 #. module: ssi_data_requirement_mixin
 #: model:ir.model.fields,field_description:ssi_data_requirement_mixin.field_data_requirement__website_message_ids
