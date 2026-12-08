@@ -1,0 +1,401 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_transaction_queue_mixin
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 00:00+0000\n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__name
+msgid "# Document"
+msgstr "No. Dokumen"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_needaction
+msgid "Action Needed"
+msgstr "Tindakan Diperlukan"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__allowed_policy_template_ids
+msgid "Allowed Policy Templates"
+msgstr "Templat Kebijakan yang Diizinkan"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__manual_number_ok
+msgid "Can Input Manual Document Number"
+msgstr "Dapat Mengisi Nomor Dokumen Manual"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__restart_ok
+msgid "Can Restart"
+msgstr "Dapat Memulai Ulang"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__company_id
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__company_partner_id
+msgid "Company Partner"
+msgstr "Mitra Perusahaan"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__company_id
+msgid ""
+"Company that own the document\n"
+"\n"
+"* Automatically filled with user's company.\n"
+"  Default company can be changed"
+msgstr ""
+"Perusahaan yang memiliki dokumen\n"
+"\n"
+"* Otomatis diisi dengan perusahaan pengguna.\n"
+"  Perusahaan default dapat diubah"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome mis. fa-tasks"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+"Catatan bebas yang dilampirkan pada dokumen, digunakan untuk keterangan atau "
+"informasi tambahan terkait transaksi."
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menunjukkan aktivitas pengecualian."
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_needaction
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan memiliki kesalahan pengiriman."
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__manual_number_ok
+msgid ""
+"Manual number assignment policy\n"
+"\n"
+"* If active user can edit document number"
+msgstr ""
+"Kebijakan penetapan nomor manual\n"
+"\n"
+"* Jika aktif, pengguna dapat mengedit nomor dokumen"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah kesalahan"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+"Mitra (res.partner) yang terhubung dengan perusahaan dokumen\n"
+"\n"
+"* Otomatis mengikuti 'company_id.partner_id'.\n"
+"* Digunakan untuk pelaporan/pencetakan dokumen yang memerlukan mitra "
+"tingkat\n"
+"  perusahaan, bukan mitra pengguna penanggung jawab."
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__policy_template_id
+msgid "Policy Template"
+msgstr "Templat Kebijakan"
+
+#. module: ssi_transaction_queue_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_transaction_queue_mixin.queue
+msgid "Queue Processing"
+msgstr "Pemrosesan Antrean"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__user_id
+msgid "Responsible"
+msgstr "Penanggung Jawab"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna yang Bertanggung Jawab"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__restart_ok
+msgid ""
+"Restart policy\n"
+"\n"
+"* If active user can see and execute 'Restart' button"
+msgstr ""
+"Kebijakan mulai ulang\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Mulai Ulang'"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__reviewer_id
+msgid "Reviewer"
+msgstr "Pemeriksa"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__state
+msgid "State"
+msgstr "Status"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo telah berlalu\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas di masa depan."
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model,name:ssi_transaction_queue_mixin.model_mixin_transaction_queue
+msgid "Transaction + Queue Mixin"
+msgstr "Mixin Transaksi + Antrean"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__name
+msgid ""
+"Transaction/document number\n"
+"\n"
+"* Unique indentifer of transaction\n"
+"* Leave '/' to automatically generate number\n"
+"* Change '/' into any number/identifier to manually assign number.\n"
+"  Manual number assignment can be done in 'Draft' state\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign "
+"number.\n"
+"* Transaction with number other than '/' can not be deleted."
+msgstr ""
+"Nomor transaksi/dokumen\n"
+"\n"
+"* Pengenal unik transaksi\n"
+"* Biarkan '/' untuk menghasilkan nomor secara otomatis\n"
+"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara "
+"manual.\n"
+"  Penetapan nomor manual dapat dilakukan pada status 'Draft'\n"
+"  Hanya pengguna dengan kebijakan 'Dapat Menetapkan Nomor Manual' yang dapat "
+"menetapkan nomor secara manual.\n"
+"* Transaksi dengan nomor selain '/' tidak dapat dihapus."
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada catatan."
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_unread
+msgid "Unread Messages"
+msgstr "Pesan Belum Dibaca"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan Belum Dibaca"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__user_id
+msgid ""
+"User that responsible for document\n"
+"\n"
+"* Create user can be different with responsible user\n"
+"* Automatically filled with user that initiate document creation.\n"
+"  Default responsible can be changed."
+msgstr ""
+"Pengguna yang bertanggung jawab atas dokumen\n"
+"\n"
+"* Pembuat dapat berbeda dengan penanggung jawab\n"
+"* Otomatis diisi dengan pengguna yang memulai pembuatan dokumen.\n"
+"  Penanggung jawab default dapat diubah."
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__reviewer_id
+msgid ""
+"User that responsible to review document\n"
+"\n"
+"* Unless it configured to approve reviewer does not equal to approver"
+msgstr ""
+"Pengguna yang bertanggung jawab meninjau dokumen\n"
+"\n"
+"* Kecuali dikonfigurasi, peninjau tidak sama dengan penyetuju"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_queue_mixin.field_mixin_transaction_queue__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_transaction_queue_mixin
+#: model:ir.model.fields,help:ssi_transaction_queue_mixin.field_mixin_transaction_queue__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
+msgstr ""
+"Status alur kerja dokumen\n"
+"\n"
+"* 'draft' adalah satu-satunya status dasar yang disediakan mixin ini.\n"
+"* Status lain (mis. confirmed, done, cancel) ditambahkan oleh modul mixin\n"
+"  turunan (seperti mixin confirm/done/cancel) melalui 'selection_add'."
