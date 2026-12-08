@@ -35,7 +35,7 @@ addon | version | maintainers | summary
 [ssi_multiple_approval_mixin](ssi_multiple_approval_mixin/) | 14.0.1.11.0 |  | Multiple Approval
 [ssi_operating_unit_mixin](ssi_operating_unit_mixin/) | 14.0.1.3.0 |  | Operating Unit Mixin
 [ssi_partner_mixin](ssi_partner_mixin/) | 14.0.1.3.0 |  | Partner Mixin
-[ssi_policy_mixin](ssi_policy_mixin/) | 14.0.1.4.0 |  | Policy Mixin
+[ssi_policy_mixin](ssi_policy_mixin/) | 14.0.1.4.1 |  | Policy Mixin
 [ssi_pricelist_mixin](ssi_pricelist_mixin/) | 14.0.1.1.0 |  | Pricelist Mixin
 [ssi_print_mixin](ssi_print_mixin/) | 14.0.1.3.2 |  | Print Policy Mixin
 [ssi_product_line_account_mixin](ssi_product_line_account_mixin/) | 14.0.2.5.0 |  | Product Line Mixin - With Accounting
@@ -50,11 +50,11 @@ addon | version | maintainers | summary
 [ssi_res_users_m2o_configurator_mixin](ssi_res_users_m2o_configurator_mixin/) | 14.0.1.0.0 |  | res.users Many2one Configurator Mixin
 [ssi_salesperson_mixin](ssi_salesperson_mixin/) | 14.0.1.1.0 |  | Salesperson Mixin
 [ssi_schema_parser_mixin](ssi_schema_parser_mixin/) | 14.0.2.0.0 |  | Generic schema parser mixin with validation support
-[ssi_sequence_mixin](ssi_sequence_mixin/) | 14.0.2.0.3 |  | Sequence Mixin
+[ssi_sequence_mixin](ssi_sequence_mixin/) | 14.0.2.0.4 |  | Sequence Mixin
 [ssi_source_document_mixin](ssi_source_document_mixin/) | 14.0.1.1.0 |  | Source Document Mixin
-[ssi_state_change_constrain_mixin](ssi_state_change_constrain_mixin/) | 14.0.1.7.3 |  | State Change Constrain Mixin
-[ssi_state_change_history_mixin](ssi_state_change_history_mixin/) | 14.0.1.2.0 |  | State Change History Mixin
-[ssi_status_check_mixin](ssi_status_check_mixin/) | 14.0.2.4.6 |  | Status Check Mixin
+[ssi_state_change_constrain_mixin](ssi_state_change_constrain_mixin/) | 14.0.1.7.4 |  | State Change Constrain Mixin
+[ssi_state_change_history_mixin](ssi_state_change_history_mixin/) | 14.0.1.2.1 |  | State Change History Mixin
+[ssi_status_check_mixin](ssi_status_check_mixin/) | 14.0.2.4.7 |  | Status Check Mixin
 [ssi_tag_mixin](ssi_tag_mixin/) | 14.0.1.0.0 |  | Tag Mixin
 [ssi_term_condition_mixin](ssi_term_condition_mixin/) | 14.0.1.2.0 |  | Terms and Conditions Mixin
 [ssi_transaction_cancel_mixin](ssi_transaction_cancel_mixin/) | 14.0.1.14.1 |  | Transaction Mixin - Cancel State
