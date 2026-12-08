@@ -10,6 +10,7 @@ msgstr ""
 "PO-Revision-Date: 2025-11-17 08:25+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
+"Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
@@ -117,6 +118,15 @@ msgstr "Pengikut (Mitra)"
 #: model:ir.model.fields,help:ssi_transaction_open_mixin.field_mixin_transaction_open__activity_type_icon
 msgid "Font awesome icon e.g. fa-tasks"
 msgstr "Ikon Font Awesome mis. fa-tasks"
+
+#. module: ssi_transaction_open_mixin
+#: model:ir.model.fields,help:ssi_transaction_open_mixin.field_mixin_transaction_open__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+"Catatan bebas yang dilampirkan pada dokumen, digunakan untuk keterangan atau "
+"informasi tambahan terkait transaksi."
 
 #. module: ssi_transaction_open_mixin
 #: model:ir.model.fields,field_description:ssi_transaction_open_mixin.field_mixin_transaction_open__id
@@ -236,98 +246,26 @@ msgid "Number of unread messages"
 msgstr "Jumlah pesan yang belum dibaca"
 
 #. module: ssi_transaction_open_mixin
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__client_account_mapping__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__client_trial_balance__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_worksheet__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_worksheet_mixin__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_0427d28__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_09253fe__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_1d9338d__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_369c5a5__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_437fc8f__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_6dcda0e__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_805d4d5__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_806c4e1__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_842f0d6__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_a025441__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_a0319a2__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_a033cc6__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_a13a30e__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_a418d89__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_a58e29c__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_a604795__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_a753ab9__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_a8c54f3__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_a8f4d88__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_ab19fd4__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_abd82ed__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_ae11f7e__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_ae48e68__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_ae598e6__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_b1f820c__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_b26d482__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_b32655a__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_b3ff42f__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_b555edd__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_b59b886__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_b66777d__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_b9d8a5c__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_ba9b2f0__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_bab9d32__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_bb33b94__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_bbbdfe7__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_bc3e272__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_bcc0d76__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_bdcdfc5__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_be62e79__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_bfb6dae__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_c0d0898__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_c0e0eec__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_c165170__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_c16abd7__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_c2375d8__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_c40cfd9__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_c435bcd__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_c8740d4__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_c94e287__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_cae598e__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_cb82c5f__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_cbbbaf4__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_cda3a68__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_d133f46__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_d33420f__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_d3d2719__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_d4289e4__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_d66d87a__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_d8aaebc__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_d9d2b44__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_dae9f3c__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_ddf034c__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_de417a6__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_de69c2f__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_e1f2d98__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_e301171__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_e51bb1c__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_e59c663__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_e78a3c6__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_eabdaad__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_ee819ae__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_f3a78de__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_f3ed115__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_f5a3cee__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_f5e7049__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_f63f569__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_f6a227__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_f87b2e1__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_f9f3299__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_fbbe0f8__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_fbf57ee__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_fc75636__state__open
-#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__general_audit_ws_ff42fdc__state__open
+#: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__data_requirement__state__open
 #: model:ir.model.fields.selection,name:ssi_transaction_open_mixin.selection__mixin_transaction_open__state__open
 msgid "On Progress"
 msgstr "Dalam Proses"
+
+#. module: ssi_transaction_open_mixin
+#: model:ir.model.fields,help:ssi_transaction_open_mixin.field_mixin_transaction_open__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+"Mitra (res.partner) yang terhubung dengan perusahaan dokumen\n"
+"\n"
+"* Otomatis mengikuti 'company_id.partner_id'.\n"
+"* Digunakan untuk pelaporan/pencetakan dokumen yang memerlukan mitra "
+"tingkat\n"
+"  perusahaan, bukan mitra pengguna penanggung jawab."
 
 #. module: ssi_transaction_open_mixin
 #: model:ir.model.fields,field_description:ssi_transaction_open_mixin.field_mixin_transaction_open__policy_template_id
@@ -415,16 +353,19 @@ msgid ""
 "* Leave '/' to automatically generate number\n"
 "* Change '/' into any number/identifier to manually assign number.\n"
 "  Manual number assignment can be done in 'Draft' state\n"
-"  Only user with 'Can Manualy Assign Number' policy can manually assign number.\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign "
+"number.\n"
 "* Transaction with number other than '/' can not be deleted."
 msgstr ""
 "Nomor transaksi/dokumen\n"
 "\n"
 "* Pengenal unik transaksi\n"
 "* Biarkan '/' untuk menghasilkan nomor secara otomatis\n"
-"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara manual.\n"
+"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara "
+"manual.\n"
 "  Penetapan nomor manual dapat dilakukan pada status 'Draft'\n"
-"  Hanya pengguna dengan kebijakan 'Dapat Menetapkan Nomor Manual' yang dapat menetapkan nomor secara manual.\n"
+"  Hanya pengguna dengan kebijakan 'Dapat Menetapkan Nomor Manual' yang dapat "
+"menetapkan nomor secara manual.\n"
 "* Transaksi dengan nomor selain '/' tidak dapat dihapus."
 
 #. module: ssi_transaction_open_mixin
@@ -466,4 +407,30 @@ msgid ""
 msgstr ""
 "Pengguna yang bertanggung jawab meninjau dokumen\n"
 "\n"
-"* Kecuali dikonfigurasi untuk menyetujui, pemeriksa tidak sama dengan penyetuju"
+"* Kecuali dikonfigurasi untuk menyetujui, pemeriksa tidak sama dengan "
+"penyetuju"
+
+#. module: ssi_transaction_open_mixin
+#: model:ir.model.fields,field_description:ssi_transaction_open_mixin.field_mixin_transaction_open__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_transaction_open_mixin
+#: model:ir.model.fields,help:ssi_transaction_open_mixin.field_mixin_transaction_open__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_transaction_open_mixin
+#: model:ir.model.fields,help:ssi_transaction_open_mixin.field_mixin_transaction_open__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
+msgstr ""
+"Status alur kerja dokumen\n"
+"\n"
+"* 'draft' adalah satu-satunya status dasar yang disediakan mixin ini.\n"
+"* Status lain (mis. confirmed, done, cancel) ditambahkan oleh modul mixin\n"
+"  turunan (seperti mixin confirm/done/cancel) melalui 'selection_add'."
