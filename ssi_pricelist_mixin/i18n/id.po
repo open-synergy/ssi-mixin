@@ -1,0 +1,51 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_pricelist_mixin
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_pricelist_mixin
+#: model:ir.model.fields,field_description:ssi_pricelist_mixin.field_mixin_pricelist__allowed_pricelist_ids
+msgid "Allowed Pricelists"
+msgstr "Daftar Harga yang Diizinkan"
+
+#. module: ssi_pricelist_mixin
+#: model:ir.model.fields,field_description:ssi_pricelist_mixin.field_mixin_pricelist__currency_id
+msgid "Currency"
+msgstr "Mata Uang"
+
+#. module: ssi_pricelist_mixin
+#: model:ir.model.fields,field_description:ssi_pricelist_mixin.field_mixin_pricelist__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_pricelist_mixin
+#: model:ir.model.fields,field_description:ssi_pricelist_mixin.field_mixin_pricelist__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_pricelist_mixin
+#: model:ir.model.fields,field_description:ssi_pricelist_mixin.field_mixin_pricelist____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_pricelist_mixin
+#: model:ir.model.fields,field_description:ssi_pricelist_mixin.field_mixin_pricelist__pricelist_id
+msgid "Pricelist"
+msgstr "Daftar Harga"
+
+#. module: ssi_pricelist_mixin
+#: model:ir.model,name:ssi_pricelist_mixin.model_mixin_pricelist
+msgid "Pricelist Mixin"
+msgstr "Mixin Daftar Harga"

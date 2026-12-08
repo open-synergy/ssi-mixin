@@ -1,0 +1,56 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_currency_mixin
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_currency_mixin
+#: model:ir.model.fields,field_description:ssi_currency_mixin.field_mixin_currency__company_id
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_currency_mixin
+#: model:ir.model,name:ssi_currency_mixin.model_mixin_currency
+msgid "Currency Mixin"
+msgstr "Mixin Mata Uang"
+
+#. module: ssi_currency_mixin
+#: model:ir.model.fields,field_description:ssi_currency_mixin.field_mixin_currency__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_currency_mixin
+#: model:ir.model.fields,field_description:ssi_currency_mixin.field_mixin_currency__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_currency_mixin
+#: model:ir.model.fields,field_description:ssi_currency_mixin.field_mixin_currency____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_currency_mixin
+#: model:ir.model.fields,field_description:ssi_currency_mixin.field_mixin_currency__rate_inverted
+msgid "Rate Inverted"
+msgstr "Kurs Dibalik"
+
+#. module: ssi_currency_mixin
+#: model:ir.model.fields,field_description:ssi_currency_mixin.field_mixin_currency__currency_id
+msgid "Transaction Currency"
+msgstr "Mata Uang Transaksi"
+
+#. module: ssi_currency_mixin
+#: model:ir.model.fields,field_description:ssi_currency_mixin.field_mixin_currency__rate
+msgid "Transaction Rate"
+msgstr "Kurs Transaksi"

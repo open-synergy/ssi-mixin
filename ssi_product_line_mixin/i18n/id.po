@@ -1,0 +1,159 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_product_line_mixin
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line__allowed_uom_ids
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier__allowed_uom_ids
+msgid "Allowed UoMs"
+msgstr "Satuan Ukur yang Diizinkan"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line__name
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier__name
+msgid "Description"
+msgstr "Deskripsi"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line__display_name
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier__display_name
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier_factor__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,help:ssi_product_line_mixin.field_mixin_product_line_multiplier_factor__sequence
+msgid "Display order of the factor within its line."
+msgstr "Urutan tampilan faktor dalam barisnya."
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier_factor__factor
+msgid "Factor"
+msgstr "Faktor"
+
+#. module: ssi_product_line_mixin
+#: code:addons/ssi_product_line_mixin/models/mixin_product_line_multiplier_factor.py:0
+#, python-format
+msgid "Factor must be greater than zero."
+msgstr "Faktor harus lebih besar dari nol."
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line__id
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier__id
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier_factor__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,help:ssi_product_line_mixin.field_mixin_product_line_multiplier_factor__name
+msgid "Label of the factor, for example Persons or Days."
+msgstr "Label faktor, misalnya Orang atau Hari."
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line____last_update
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier____last_update
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier_factor____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier_factor__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line__note
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line__product_id
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier__product_id
+msgid "Product"
+msgstr "Produk"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line__product_category_id
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier__product_category_id
+msgid "Product Category"
+msgstr "Kategori Produk"
+
+#. module: ssi_product_line_mixin
+#: model:ir.ui.menu,name:ssi_product_line_mixin.menu_product_line
+msgid "Product Line"
+msgstr "Baris Produk"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model,name:ssi_product_line_mixin.model_mixin_product_line
+msgid "Product Line Mixin"
+msgstr "Mixin Baris Produk"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model,name:ssi_product_line_mixin.model_mixin_product_line_multiplier_factor
+msgid "Product Line Multiplier Factor Mixin"
+msgstr "Mixin Faktor Pengali Baris Produk"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model,name:ssi_product_line_mixin.model_mixin_product_line_multiplier
+msgid "Product Line Multiplier Mixin"
+msgstr "Mixin Pengali Baris Produk"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line__quantity
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier__quantity
+msgid "Quantity"
+msgstr "Kuantitas"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,help:ssi_product_line_mixin.field_mixin_product_line__product_category_id
+#: model:ir.model.fields,help:ssi_product_line_mixin.field_mixin_product_line_multiplier__product_category_id
+msgid "Select category for the current product"
+msgstr "Pilih kategori untuk produk saat ini"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line__sequence
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier__sequence
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier_factor__sequence
+msgid "Sequence"
+msgstr "Urutan"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,help:ssi_product_line_mixin.field_mixin_product_line_multiplier_factor__uom_id
+msgid ""
+"Unit label of the factor. Informational only: it is not used in the "
+"calculation and no conversion is applied."
+msgstr ""
+"Label satuan faktor. Hanya informasi: tidak dipakai dalam perhitungan "
+"dan tidak ada konversi yang diterapkan."
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line__uom_id
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier__uom_id
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier_factor__uom_id
+msgid "UoM"
+msgstr "Satuan Ukur"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line__uom_quantity
+#: model:ir.model.fields,field_description:ssi_product_line_mixin.field_mixin_product_line_multiplier__uom_quantity
+msgid "UoM Quantity"
+msgstr "Kuantitas Satuan Ukur"
+
+#. module: ssi_product_line_mixin
+#: model:ir.model.fields,help:ssi_product_line_mixin.field_mixin_product_line_multiplier_factor__factor
+msgid "Value multiplied into the line quantity. Must be positive."
+msgstr "Nilai yang dikalikan ke kuantitas baris. Harus positif."
