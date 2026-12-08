@@ -1,0 +1,398 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_print_mixin
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_print_mixin
+#: code:addons/ssi_print_mixin/models/print_document_type.py:0
+#: code:addons/ssi_print_mixin/models/print_document_type.py:0
+#, python-format
+msgid "%s (copy)"
+msgstr "%s (salinan)"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__message_needaction
+msgid "Action Needed"
+msgstr "Perlu Tindakan"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__active
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.print_document_type_view_search
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_base_print_document__allowed_print_action_ids
+msgid "Allowed Print Action"
+msgstr "Aksi Cetak yang Diizinkan"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_base_print_document__allowed_type_ids
+msgid "Allowed Print Types"
+msgstr "Jenis Cetak yang Diizinkan"
+
+#. module: ssi_print_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.print_document_type_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.print_document_type_view_search
+msgid "Archived"
+msgstr "Diarsipkan"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_print_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.base_print_document_view_form
+msgid "Cancel"
+msgstr "Batal"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_ir_actions_report__print_python_code
+msgid "Condition"
+msgstr "Kondisi"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_base_print_document__create_uid
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_base_print_document__create_date
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_base_print_document__display_name
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_ir_actions_report__display_name
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_mixin_print_document__display_name
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,help:ssi_print_mixin.field_print_document_type__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome, mis. fa-tasks"
+
+#. module: ssi_print_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.print_document_type_view_form
+msgid "Generate Code"
+msgstr "Buat Kode"
+
+#. module: ssi_print_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.print_document_type_view_tree
+msgid "Generate code"
+msgstr "Buat kode"
+
+#. module: ssi_print_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.print_document_type_view_tree
+msgid "Generate code. Are you sure?"
+msgstr "Buat kode. Apakah Anda yakin?"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_base_print_document__id
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_ir_actions_report__id
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_mixin_print_document__id
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,help:ssi_print_mixin.field_print_document_type__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menandai aktivitas pengecualian."
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,help:ssi_print_mixin.field_print_document_type__message_needaction
+#: model:ir.model.fields,help:ssi_print_mixin.field_print_document_type__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,help:ssi_print_mixin.field_print_document_type__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan mengalami kesalahan pengiriman."
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_base_print_document____last_update
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_ir_actions_report____last_update
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_mixin_print_document____last_update
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_base_print_document__write_uid
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_base_print_document__write_date
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__model
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.print_document_type_view_search
+msgid "Model"
+msgstr "Model"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_ir_actions_report__print_multi
+msgid "Multiple Records"
+msgstr "Beberapa Rekaman"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_print_mixin
+#: code:addons/ssi_print_mixin/wizards/base_print_document.py:0
+#: code:addons/ssi_print_mixin/wizards/base_print_document.py:0
+#, python-format
+msgid "No Report Selected"
+msgstr "Tidak Ada Laporan yang Dipilih"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__note
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.print_document_type_view_form
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah kesalahan"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,help:ssi_print_mixin.field_print_document_type__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,help:ssi_print_mixin.field_print_document_type__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,help:ssi_print_mixin.field_print_document_type__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_print_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.base_print_document_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.button_ssi_print
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.tree_button_print
+msgid "Print"
+msgstr "Cetak"
+
+#. module: ssi_print_mixin
+#: model:ir.model,name:ssi_print_mixin.model_mixin_print_document
+msgid "Print Document Mixin"
+msgstr "Mixin Dokumen Cetak"
+
+#. module: ssi_print_mixin
+#: model:ir.model,name:ssi_print_mixin.model_print_document_type
+msgid "Print Document Type"
+msgstr "Jenis Dokumen Cetak"
+
+#. module: ssi_print_mixin
+#: model:ir.actions.act_window,name:ssi_print_mixin.print_document_type_action
+#: model:ir.ui.menu,name:ssi_print_mixin.print_document_type_menu
+msgid "Print Document Types"
+msgstr "Jenis Dokumen Cetak"
+
+#. module: ssi_print_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.ir_actions_report_view_form
+msgid "Print Policy"
+msgstr "Kebijakan Cetak"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__model_id
+msgid "Referenced Model"
+msgstr "Model yang Direferensikan"
+
+#. module: ssi_print_mixin
+#: model:ir.model,name:ssi_print_mixin.model_ir_actions_report
+msgid "Report Action"
+msgstr "Aksi Laporan"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_base_print_document__report_action_id
+msgid "Report Template"
+msgstr "Templat Laporan"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_ir_actions_report__print_document_type_ids
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__report_ids
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.print_document_type_view_form
+msgid "Reports"
+msgstr "Laporan"
+
+#. module: ssi_print_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.print_document_type_view_tree
+msgid "Reset code"
+msgstr "Atur ulang kode"
+
+#. module: ssi_print_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.print_document_type_view_tree
+msgid "Reset code. Are you sure?"
+msgstr "Atur ulang kode. Apakah Anda yakin?"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna Penanggung Jawab"
+
+#. module: ssi_print_mixin
+#: model:ir.actions.act_window,name:ssi_print_mixin.base_print_document_action
+#: model:ir.model,name:ssi_print_mixin.model_base_print_document
+msgid "Select Report To Print"
+msgstr "Pilih Laporan untuk Dicetak"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,help:ssi_print_mixin.field_print_document_type__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo sudah lewat\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas mendatang."
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,help:ssi_print_mixin.field_ir_actions_report__print_python_code
+msgid "The result of executing the expresion must be a boolean."
+msgstr "Hasil eksekusi ekspresi harus berupa boolean."
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_base_print_document__type_id
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__name
+msgid "Type"
+msgstr "Jenis"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,help:ssi_print_mixin.field_print_document_type__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada rekaman."
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__message_unread
+msgid "Unread Messages"
+msgstr "Pesan yang Belum Dibaca"
+
+#. module: ssi_print_mixin
+#: model:ir.model.fields,field_description:ssi_print_mixin.field_print_document_type__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan yang Belum Dibaca"
+
+#. module: ssi_print_mixin
+#: model_terms:ir.ui.view,arch_db:ssi_print_mixin.base_print_document_view_form
+msgid "or"
+msgstr "atau"
