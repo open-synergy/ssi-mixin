@@ -28,7 +28,7 @@ addon | version | maintainers | summary
 [ssi_data_requirement_mixin_operating_unit](ssi_data_requirement_mixin_operating_unit/) | 14.0.1.1.1 |  | Data Requirement Mixin + Operating Unit
 [ssi_decorator](ssi_decorator/) | 14.0.1.5.2 |  | SSI - Decorator
 [ssi_duration_mixin](ssi_duration_mixin/) | 14.0.2.1.1 |  | Duration Mixin
-[ssi_field_date_callable_attribute](ssi_field_date_callable_attribute/) | 14.0.1.1.0 |  | Custom Date Field With Callable Attribute
+[ssi_field_date_callable_attribute](ssi_field_date_callable_attribute/) | 14.0.1.1.1 |  | Custom Date Field With Callable Attribute
 [ssi_localdict_mixin](ssi_localdict_mixin/) | 14.0.1.0.1 |  | Localdict Mixin
 [ssi_m2o_configurator_mixin](ssi_m2o_configurator_mixin/) | 14.0.2.1.1 |  | Many2one Configurator Mixin
 [ssi_master_data_mixin](ssi_master_data_mixin/) | 14.0.4.4.1 |  | Master Data Mixin
