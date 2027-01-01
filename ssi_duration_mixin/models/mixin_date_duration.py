@@ -34,30 +34,89 @@ class MixinDateDuration(models.AbstractModel):
 
     @api.model
     def _get_date_start_required(self):
+        """Return the ``required`` flag of the ``date_start`` field.
+
+        Passed as the callable ``required`` attribute of ``date_start``.
+        Extension point: set ``_date_start_required`` on the inheriting model
+        or override this method.
+
+        :return: boolean
+        """
         return self._date_start_required
 
     @api.model
     def _get_date_start_readonly(self):
+        """Return the ``readonly`` flag of the ``date_start`` field.
+
+        Passed as the callable ``readonly`` attribute of ``date_start``.
+        Extension point: set ``_date_start_readonly`` on the inheriting model
+        or override this method.
+
+        :return: boolean
+        """
         return self._date_start_readonly
 
     @api.model
     def _get_date_end_required(self):
+        """Return the ``required`` flag of the ``date_end`` field.
+
+        Passed as the callable ``required`` attribute of ``date_end``.
+        Extension point: set ``_date_end_required`` on the inheriting model
+        or override this method.
+
+        :return: boolean
+        """
         return self._date_end_required
 
     @api.model
     def _get_date_end_readonly(self):
+        """Return the ``readonly`` flag of the ``date_end`` field.
+
+        Passed as the callable ``readonly`` attribute of ``date_end``.
+        Extension point: set ``_date_end_readonly`` on the inheriting model
+        or override this method.
+
+        :return: boolean
+        """
         return self._date_end_readonly
 
     @api.model
     def _get_date_start_string(self):
+        """Return the label of the ``date_start`` field.
+
+        Passed as the callable ``string`` attribute of ``date_start``.
+        Extension point: set ``_date_start_string`` on the inheriting model
+        or override this method.
+
+        :return: string
+        """
         return self._date_start_string
 
     @api.model
     def _get_date_end_string(self):
+        """Return the label of the ``date_end`` field.
+
+        Passed as the callable ``string`` attribute of ``date_end``.
+        Extension point: set ``_date_end_string`` on the inheriting model
+        or override this method.
+
+        :return: string
+        """
         return self._date_end_string
 
     @api.model
     def _get_date_start_state(self):
+        """Build the ``states`` dictionary of the ``date_start`` field.
+
+        Only states listed in ``_date_start_states_list`` become keys. A state
+        also listed in ``_date_start_states_required`` or
+        ``_date_start_states_readonly`` gets the negation of
+        ``_date_start_required`` or ``_date_start_readonly`` respectively;
+        those two lists must be subsets of ``_date_start_states_list``.
+
+        :return: dict mapping state name to a list of
+            ``(attribute, boolean)`` tuples
+        """
         result = {}
         if self._date_start_states_list:
             for state in self._date_start_states_list:
@@ -74,6 +133,17 @@ class MixinDateDuration(models.AbstractModel):
 
     @api.model
     def _get_date_end_state(self):
+        """Build the ``states`` dictionary of the ``date_end`` field.
+
+        Only states listed in ``_date_end_states_list`` become keys. A state
+        also listed in ``_date_end_states_required`` or
+        ``_date_end_states_readonly`` gets the negation of
+        ``_date_end_required`` or ``_date_end_readonly`` respectively;
+        those two lists must be subsets of ``_date_end_states_list``.
+
+        :return: dict mapping state name to a list of
+            ``(attribute, boolean)`` tuples
+        """
         result = {}
         if self._date_end_states_list:
             for state in self._date_end_states_list:
@@ -103,6 +173,12 @@ class MixinDateDuration(models.AbstractModel):
 
     @api.constrains("date_start", "date_end")
     def _check_date_start_end(self):
+        """Reject a record whose ``date_end`` is earlier than ``date_start``.
+
+        The check is skipped when either date is empty.
+
+        :raises UserError: if ``date_end`` is earlier than ``date_start``
+        """
         for record in self:
             if record.date_start and record.date_end:
                 strWarning = _("Date end must be greater than date start")
