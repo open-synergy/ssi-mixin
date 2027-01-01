@@ -12,6 +12,20 @@ module. Extends ``data_requirement`` and ``data_requirement_package`` with
 and restricted per operating unit.
 
 
+Work Instruction
+================
+
+Data Requirement
+----------------
+
+* `Create Data Requirement <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin_operating_unit/docs/data_requirement/01-create.md>`_
+
+Data Requirement Package
+------------------------
+
+* `Create Data Requirement Package <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin_operating_unit/docs/data_requirement_package/01-create.md>`_
+
+
 Bug Tracker
 ===========
 
