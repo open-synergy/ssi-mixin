@@ -32,6 +32,7 @@ class AiTrace(models.Model):
 
     _name = "ai_trace"
     _description = "AI Trace"
+    _rec_name = "session_key"
     _order = "date desc, id desc"
 
     model_id = fields.Many2one(
@@ -129,6 +130,25 @@ class AiTrace(models.Model):
         help="Plain text excerpt of the prompt or the result, at most 160 "
         "characters, with line breaks replaced by spaces.",
     )
+
+    def name_get(self):
+        """Name each entry after its session, turn and kind.
+
+        The session key alone would show all entries of one session as
+        identical choices, so the turn number and the translated label of
+        the kind are appended.
+
+        :return: list of ``(id, "<session_key> #<turn> - <kind label>")``
+        """
+        kind_labels = dict(self._fields["kind"]._description_selection(self.env))
+        return [
+            (
+                record.id,
+                "%s #%s - %s"
+                % (record.session_key, record.turn, kind_labels[record.kind]),
+            )
+            for record in self
+        ]
 
     @api.depends("prompt", "result")
     def _compute_snippet(self):

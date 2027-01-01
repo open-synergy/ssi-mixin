@@ -39,3 +39,25 @@ class TestAiTrace(YamlTransactionCase):
         self.assertEqual(records.mapped("turn"), [3, 1, 2])
         again = self.env["ai_trace"].ai_trace_append(list(reversed(entries)))
         self.assertEqual(again, list(reversed(ids)))
+
+    def test_name_get_and_name_search(self):
+        """Show session, turn and kind, and find entries by session key.
+
+        Pure Python -- trigger P1 (L-01: ``action: call`` drops the
+        return value, so neither ``name_get`` nor ``name_search`` can be
+        asserted in YAML).
+        """
+        partner = self.env["res.partner"].create({"name": "AI Trace Partner"})
+        entry = self.env["ai_trace"].create(
+            {
+                "model_id": self.env["ir.model"]._get("res.partner").id,
+                "res_id": partner.id,
+                "session_key": "S1",
+                "turn": 3,
+                "kind": "turn",
+            }
+        )
+        self.assertEqual(entry.name_get(), [(entry.id, "S1 #3 - Turn")])
+        found = self.env["ai_trace"].name_search("S1")
+        self.assertIn((entry.id, "S1 #3 - Turn"), found)
+        self.assertEqual(self.env["ai_trace"].name_search("tak-ada"), [])
