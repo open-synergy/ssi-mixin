@@ -9,6 +9,14 @@ from odoo.addons.ssi_decorator import ssi_decorator
 
 
 class MixinCustomInfo(models.AbstractModel):
+    """
+    Mixin that adds custom information to any model.
+
+    A consumer model gets a template field and the list of custom values
+    driven by the template lines. Set ``_custom_info_create_page`` to True to
+    insert the custom information page into the form view.
+    """
+
     _description = "Inheritable abstract model to add custom info in any model"
     _inherit = [
         "mixin.decorator",
@@ -33,6 +41,11 @@ class MixinCustomInfo(models.AbstractModel):
 
     @ssi_decorator.insert_on_form_view()
     def _custom_info_insert_form_element(self, view_arch):
+        """Insert the custom information page into the form view.
+
+        :param view_arch: form view architecture being built
+        :return: the view architecture, unchanged when the page is disabled
+        """
         if self._custom_info_create_page:
             view_arch = self._add_view_element(
                 view_arch=view_arch,
@@ -43,6 +56,15 @@ class MixinCustomInfo(models.AbstractModel):
         return view_arch
 
     def onchange(self, values, field_name, field_onchange):
+        """Add the custom value subfields to the onchange specification.
+
+        The web client does not request these subfields by itself.
+
+        :param values: current form values
+        :param field_name: changed field names
+        :param field_onchange: onchange specification of the view
+        :return: the result of the parent ``onchange``
+        """
         x2many_field = "custom_info_ids"
         if x2many_field in field_onchange:
             subfields = getattr(self, x2many_field)._fields.keys()
@@ -60,7 +82,11 @@ class MixinCustomInfo(models.AbstractModel):
     @api.onchange(
         "custom_info_template_id",
     )
-    def _onchange_custom_info_template_id(self):
+    def onchange_custom_info_ids(self):
+        """Add the template properties missing from the custom values.
+
+        Values already filled in are kept.
+        """
         values = self.custom_info_ids.filtered(lambda r: r.value)
         if self.custom_info_template_id:
             template = self.custom_info_template_id
@@ -78,7 +104,16 @@ class MixinCustomInfo(models.AbstractModel):
                 values += newvalue
         self.custom_info_ids = values
 
+    def _onchange_custom_info_template_id(self):
+        """Run ``onchange_custom_info_ids``.
+
+        Deprecated alias, kept for modules that call or override the old
+        name.
+        """
+        return self.onchange_custom_info_ids()
+
     def action_reload_custom_info_template(self):
+        """Reassign the matching template and reload the custom values."""
         for record in self:
             record.write(
                 {
@@ -88,10 +123,16 @@ class MixinCustomInfo(models.AbstractModel):
             record._reload_custom_info()
 
     def action_reload_custom_info(self):
+        """Reload the custom values from the current template."""
         for record in self:
             record._reload_custom_info()
 
     def _reload_custom_info(self):
+        """Synchronize the custom values with the current template.
+
+        Values of properties no longer on the template are deleted, missing ones
+        are created. Without a template all values are deleted.
+        """
         self.ensure_one()
         if self.custom_info_template_id:
             template = self.custom_info_template_id
@@ -122,6 +163,10 @@ class MixinCustomInfo(models.AbstractModel):
         return res
 
     def _get_custom_info_localdict(self):
+        """Return the variables available to template Python code.
+
+        :return: dict with ``env`` and ``document``
+        """
         self.ensure_one()
         return {
             "env": self.env,
@@ -129,6 +174,12 @@ class MixinCustomInfo(models.AbstractModel):
         }
 
     def _evaluate_custom_info(self, template):
+        """Tell whether a template applies to this record.
+
+        :param template: ``custom_info.template`` record, may be empty
+        :return: boolean result of the template computation method
+        :raises UserError: when the evaluation fails
+        """
         self.ensure_one()
         if not template:
             return False
@@ -141,6 +192,12 @@ class MixinCustomInfo(models.AbstractModel):
         return result
 
     def _evaluate_custom_info_use_python(self, template):
+        """Evaluate the Python code of a template.
+
+        :param template: ``custom_info.template`` record
+        :return: the ``result`` variable set by the code
+        :raises UserError: when the code fails or sets no ``result``
+        """
         self.ensure_one()
         res = False
         localdict = self._get_custom_info_localdict()
@@ -152,6 +209,11 @@ class MixinCustomInfo(models.AbstractModel):
         return res
 
     def _evaluate_custom_info_use_domain(self, template):
+        """Evaluate the domain of a template against this record.
+
+        :param template: ``custom_info.template`` record
+        :return: True when this record matches the domain
+        """
         self.ensure_one()
         result = False
         domain = [("id", "=", self.id)] + safe_eval(template.domain, {})
@@ -162,6 +224,12 @@ class MixinCustomInfo(models.AbstractModel):
         return result
 
     def _get_template_custom_info(self):
+        """Find the first template that applies to this record.
+
+        Templates of this model are evaluated by descending ``sequence``.
+
+        :return: id of the template, or False when none applies
+        """
         result = False
         obj_template = self.env["custom_info.template"]
         criteria = [

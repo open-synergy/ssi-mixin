@@ -22,7 +22,7 @@ The module ships the following models:
 * **custom_info.template_detail** — links a property to a template,
   optionally within a category.
 
-Any model that inherits ``mixin.custom_information`` gains a configurable
+Any model that inherits ``mixin.custom_info`` gains a configurable
 set of per-record custom data values driven by the assigned template.
 
 Installation
@@ -36,6 +36,44 @@ To install this module, you need to:
 4.  Go to menu *Apps -> Apps -> Main Apps*
 5.  Search For *Custom Information Mixin*
 6.  Install the module
+
+Work Instruction
+================
+
+Custom Information Category
+---------------------------
+
+* `Create Custom Information Category <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_custom_information_mixin/docs/custom_info.category/01-create.md>`_
+* `Edit Custom Information Category <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_custom_information_mixin/docs/custom_info.category/02-edit.md>`_
+* `Delete Custom Information Category <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_custom_information_mixin/docs/custom_info.category/03-delete.md>`_
+
+Custom Information Option
+-------------------------
+
+* `Create Custom Information Option <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_custom_information_mixin/docs/custom_info.option/01-create.md>`_
+* `Edit Custom Information Option <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_custom_information_mixin/docs/custom_info.option/02-edit.md>`_
+* `Delete Custom Information Option <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_custom_information_mixin/docs/custom_info.option/03-delete.md>`_
+
+Custom Information Option Set
+-----------------------------
+
+* `Create Custom Information Option Set <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_custom_information_mixin/docs/custom_info.option_set/01-create.md>`_
+* `Edit Custom Information Option Set <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_custom_information_mixin/docs/custom_info.option_set/02-edit.md>`_
+* `Delete Custom Information Option Set <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_custom_information_mixin/docs/custom_info.option_set/03-delete.md>`_
+
+Custom Information Property
+---------------------------
+
+* `Create Custom Information Property <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_custom_information_mixin/docs/custom_info.property/01-create.md>`_
+* `Edit Custom Information Property <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_custom_information_mixin/docs/custom_info.property/02-edit.md>`_
+* `Delete Custom Information Property <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_custom_information_mixin/docs/custom_info.property/03-delete.md>`_
+
+Custom Information Template
+---------------------------
+
+* `Create Custom Information Template <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_custom_information_mixin/docs/custom_info.template/01-create.md>`_
+* `Edit Custom Information Template <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_custom_information_mixin/docs/custom_info.template/02-edit.md>`_
+* `Delete Custom Information Template <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_custom_information_mixin/docs/custom_info.template/03-delete.md>`_
 
 Bug Tracker
 ===========

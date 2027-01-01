@@ -8,6 +8,14 @@ from odoo.tools.misc import get_lang
 
 
 class CustomInfoValue(models.Model):
+    """
+    Value of one custom information property on one record of any model.
+
+    The record is identified by ``model`` and ``res_id``. The typed value is
+    stored in the ``value_*`` field matching the property type and is exposed
+    as text through ``value``.
+    """
+
     _description = "Custom information value"
     _name = "custom_info.value"
     _rec_name = "value"
@@ -175,6 +183,7 @@ class CustomInfoValue(models.Model):
         "detail_id",
     )
     def _compute_allowed_option_ids(self):
+        """Compute the options selectable on selection-type values."""
         for record in self:
             result = []
             if record.detail_id and record.detail_id.property_id.field_type in [
