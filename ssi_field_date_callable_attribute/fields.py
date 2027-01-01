@@ -25,6 +25,21 @@ class DateCallable(fields.Date):
     """
 
     def _setup_attrs(self, model, name):
+        """Resolve callable field attributes while the field is set up.
+
+        Overrides ``fields.Date._setup_attrs``. After the parent has set the
+        attributes, a truthy callable ``readonly``, ``string`` or ``states``
+        is replaced by the value it returns when called with ``model``.
+
+        ``required`` is handled differently: it is called with ``model``
+        when it is truthy and the original ``readonly`` value is callable.
+        A callable ``required`` therefore stays unresolved if ``readonly``
+        is not callable, and a truthy non-callable ``required`` combined
+        with a callable ``readonly`` raises ``TypeError``.
+
+        :param model: model the field is being set up on
+        :param name: name of the field on that model
+        """
         super()._setup_attrs(model, name)
         readonly_attr = self.readonly
         if self.readonly and callable(readonly_attr):
