@@ -7,13 +7,16 @@ msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-11-17 08:51+0000\n"
-"PO-Revision-Date: 2025-11-17 08:51+0000\n"
-"Last-Translator: \n"
-"Language-Team: \n"
+"PO-Revision-Date: 2027-01-01 07:36+0000\n"
+"Last-Translator: \"Claude (MCP Weblate)\" <claude-tutur@tutur.undagi.io>\n"
+"Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-mixin-14/"
+"ssi_operating_unit_mixin/id/>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: id\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. module: ssi_operating_unit_mixin
 #: model:ir.model.fields,field_description:ssi_operating_unit_mixin.field_ir_sequence__display_name
@@ -34,7 +37,7 @@ msgstr "ID"
 #: model:ir.model.fields,field_description:ssi_operating_unit_mixin.field_mixin_multiple_operating_unit____last_update
 #: model:ir.model.fields,field_description:ssi_operating_unit_mixin.field_mixin_single_operating_unit____last_update
 msgid "Last Modified on"
-msgstr "Terakhir diubah pada"
+msgstr "Terakhir Diubah pada"
 
 #. module: ssi_operating_unit_mixin
 #: model:ir.model,name:ssi_operating_unit_mixin.model_mixin_multiple_operating_unit
