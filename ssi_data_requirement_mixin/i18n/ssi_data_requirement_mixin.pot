@@ -1291,8 +1291,3 @@ msgid ""
 "* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
 "  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
-
-#. module: ssi_data_requirement_mixin
-#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.add_data_requirement_view_form
-msgid "or"
-msgstr ""
