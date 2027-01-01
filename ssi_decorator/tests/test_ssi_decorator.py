@@ -9,7 +9,13 @@ from odoo.tests import tagged
 
 @tagged("post_install", "-at_install")
 class TestSsiDecorator(YamlTransactionCase):
+    """Cover the ``mixin.decorator`` hooks through ``test.decorator``.
+
+    The concrete fixture model comes from ``test_ssi_decorator``.
+    """
+
     def test_ssi_decorator(self):
+        """Run the YAML scenarios in ``test_data_ssi_decorator.yaml``."""
         # "mixin.decorator" is an AbstractModel and cannot be instantiated
         # directly. This suite exercises it through the concrete fixture
         # model "test.decorator" (module "test_ssi_decorator"). Guard
