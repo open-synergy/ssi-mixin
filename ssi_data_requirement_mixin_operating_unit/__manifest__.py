@@ -11,13 +11,15 @@
     "depends": [
         "ssi_data_requirement_mixin",
         "ssi_operating_unit_mixin",
+        "web_tour",
     ],
     "data": [
         "security/res_group/data_requirement.xml",
         "security/res_group/data_requirement_package.xml",
         "security/ir_rule/data_requirement.xml",
         "security/ir_rule/data_requirement_package.xml",
-        "view/data_requirement.xml",
-        "view/data_requirement_package.xml",
+        "views/data_requirement.xml",
+        "views/data_requirement_package.xml",
+        "views/assets.xml",
     ],
 }
