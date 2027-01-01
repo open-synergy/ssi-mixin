@@ -16,10 +16,18 @@
 
 import logging
 
+from openupgradelib import openupgrade
+
 _logger = logging.getLogger(__name__)
 
 
-def migrate(cr, version):
+@openupgrade.migrate()
+def migrate(env, version):
+    """Log that the link table is created by the ORM (no data change).
+
+    :param env: environment supplied by ``openupgradelib``
+    :param version: installed module version
+    """
     _logger.info(
         "ssi_data_requirement_mixin %s: data_requirement.document table "
         "will be created by Odoo ORM. Implementation modules handle data migration.",

@@ -20,6 +20,7 @@
         "ssi_localdict_mixin",
         "ssi_partner_mixin",
         "base_duration",
+        "web_tour",
     ],
     "data": [
         "security/ir_module_category_data.xml",
@@ -31,6 +32,7 @@
         "data/approval_template_data.xml",
         "data/policy_template_data.xml",
         "menu.xml",
+        "views/assets.xml",
         "wizards/add_data_requirement.xml",
         "templates/mixin_data_requirement_templates.xml",
         "views/data_requirement_type_category_views.xml",

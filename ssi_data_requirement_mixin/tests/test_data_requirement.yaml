@@ -1,0 +1,232 @@
+setup:
+  steps:
+    - step: "Create type category"
+      action: "create"
+      model: "data_requirement_type_category"
+      save_as: "category"
+      values:
+        name: "DR Category"
+        code: "/"
+
+    - step: "Create data requirement type"
+      action: "create"
+      model: "data_requirement_type"
+      save_as: "data_type"
+      values:
+        name: "DR Data Type"
+        code: "/"
+        mode: "url"
+        category_id: "REC: category.id"
+
+    - step: "Create package type"
+      action: "create"
+      model: "data_requirement_package_type"
+      save_as: "package_type"
+      values:
+        name: "DR Package Type"
+        code: "/"
+
+    - step: "Create package type detail"
+      action: "create"
+      model: "data_requirement_package_type.detail"
+      save_as: "type_detail"
+      values:
+        type_id: "REC: package_type.id"
+        data_type_id: "REC: data_type.id"
+
+    - step: "Create partner"
+      action: "create"
+      model: "res.partner"
+      save_as: "partner"
+      values:
+        name: "DR Partner"
+        is_company: true
+
+    - step: "Create contact"
+      action: "create"
+      model: "res.partner"
+      save_as: "contact"
+      values:
+        name: "DR Contact"
+        parent_id: "REC: partner.id"
+        type: "contact"
+
+    - step: "Create internal user without data requirement rights"
+      action: "create"
+      model: "res.users"
+      save_as: "plain_user"
+      values:
+        name: "DR Plain User"
+        login: "EVAL: 'dr_plain_%d' % env['res.users'].search_count([])"
+        groups_id: [[6, 0, ["REF: base.group_user"]]]
+
+    - step: "Create data requirement user"
+      action: "create"
+      model: "res.users"
+      save_as: "dr_user"
+      values:
+        name: "DR User"
+        login: "EVAL: 'dr_user_%d' % env['res.users'].search_count([])"
+        groups_id:
+          - - 6
+            - 0
+            - - "REF: base.group_user"
+              - "REF: ssi_data_requirement_mixin.data_requirement_user_group"
+
+scenarios:
+  - name: "Plain internal user cannot use the add wizard"
+    steps:
+      - step: "Create wizard as plain user"
+        action: "create"
+        model: "add_data_requirement"
+        as_user: "plain_user"
+        expect_error:
+          type: "AccessError"
+        values:
+          model_id: "REF: base.model_res_partner"
+          res_id: "REC: partner.id"
+          category_id: "REC: category.id"
+          type_id: "REC: data_type.id"
+
+  - name: "Data requirement user can use the add wizard"
+    steps:
+      - step: "Create wizard as data requirement user"
+        action: "create"
+        model: "add_data_requirement"
+        as_user: "dr_user"
+        save_as: "wizard"
+        values:
+          model_id: "REF: base.model_res_partner"
+          res_id: "REC: partner.id"
+          category_id: "REC: category.id"
+          type_id: "REC: data_type.id"
+
+      - step: "Wizard exists"
+        action: "assert"
+        target: "wizard"
+        asserts:
+          id:
+            type: "value"
+            operator: "is_truthy"
+
+  - name: "Data requirement done policy is computed"
+    steps:
+      - step: "Create data requirement"
+        action: "create"
+        model: "data_requirement"
+        save_as: "data_requirement"
+        values:
+          partner_id: "REC: partner.id"
+          contact_partner_id: "REC: contact.id"
+          type_id: "REC: data_type.id"
+          date_commitment: "2026-01-15"
+
+      - step: "Done policy is falsy"
+        action: "assert"
+        target: "data_requirement"
+        asserts:
+          done_ok:
+            type: "value"
+            operator: "is_falsy"
+
+  - name: "Data requirement package done policy is computed"
+    steps:
+      - step: "Create package"
+        action: "create"
+        model: "data_requirement_package"
+        save_as: "package"
+        values:
+          partner_id: "REC: partner.id"
+          contact_partner_id: "REC: contact.id"
+          type_id: "REC: package_type.id"
+          date: "2026-01-01"
+          date_commitment: "2026-01-15"
+
+      - step: "Done policy is falsy"
+        action: "assert"
+        target: "package"
+        asserts:
+          done_ok:
+            type: "value"
+            operator: "is_falsy"
+
+  - name: "Detail lines have readable display names"
+    steps:
+      - step: "Type detail name"
+        action: "assert"
+        target: "type_detail"
+        asserts:
+          display_name:
+            type: "value"
+            expected: "DR Package Type - DR Data Type"
+
+      - step: "Create package"
+        action: "create"
+        model: "data_requirement_package"
+        save_as: "package"
+        values:
+          partner_id: "REC: partner.id"
+          type_id: "REC: package_type.id"
+          date: "2026-01-01"
+          date_commitment: "2026-01-15"
+
+      - step: "Create package detail"
+        action: "create"
+        model: "data_requirement_package.detail"
+        save_as: "package_detail"
+        values:
+          package_id: "REC: package.id"
+          type_id: "REC: data_type.id"
+
+      - step: "Package detail name"
+        action: "assert"
+        target: "package_detail"
+        asserts:
+          display_name:
+            type: "value"
+            expected: "/ - DR Data Type"
+
+  - name: "Configurator and document link have readable display names"
+    steps:
+      - step: "Create configurator without title"
+        action: "create"
+        model: "data_requirement_configurator"
+        save_as: "configurator"
+        values:
+          model_id: "REF: base.model_res_partner"
+          object_id: "REC: partner.id"
+          type_id: "REC: data_type.id"
+
+      - step: "Configurator falls back to the type name"
+        action: "assert"
+        target: "configurator"
+        asserts:
+          display_name:
+            type: "value"
+            expected: "Contact - DR Data Type"
+
+      - step: "Create data requirement"
+        action: "create"
+        model: "data_requirement"
+        save_as: "data_requirement"
+        values:
+          partner_id: "REC: partner.id"
+          type_id: "REC: data_type.id"
+          date_commitment: "2026-01-15"
+
+      - step: "Create document link"
+        action: "create"
+        model: "data_requirement.document"
+        save_as: "document"
+        values:
+          res_model: "res.partner"
+          res_id: "REC: partner.id"
+          data_requirement_id: "REC: data_requirement.id"
+
+      - step: "Document link name"
+        action: "assert"
+        target: "document"
+        asserts:
+          display_name:
+            type: "value"
+            expected: "EVAL: '/ - res.partner,%d' % registry['partner'].id"

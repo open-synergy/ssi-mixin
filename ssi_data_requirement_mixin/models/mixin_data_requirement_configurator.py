@@ -28,6 +28,11 @@ class MixinDataRequirementConfigurator(models.AbstractModel):
     )
 
     def unlink(self):
+        """Delete the linked configurator lines before the record itself.
+
+        The lines reference records by ``Many2oneReference``, so the database
+        cannot cascade the deletion.
+        """
         for record in self.sudo():
             record.data_requirement_ids.unlink()
         _super = super(MixinDataRequirementConfigurator, self)

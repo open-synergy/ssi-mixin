@@ -26,6 +26,66 @@ The module ships the following components:
   applicable for a given document type.
 
 
+Work Instruction
+================
+
+Data Requirement Type Category
+------------------------------
+
+* `Create Data Requirement Type Category <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_type_category/01-create.md>`_
+* `Edit Data Requirement Type Category <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_type_category/02-edit.md>`_
+* `Delete Data Requirement Type Category <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_type_category/03-delete.md>`_
+* `Deactivate Data Requirement Type Category <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_type_category/04-deactivate.md>`_
+* `Activate Data Requirement Type Category <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_type_category/05-activate.md>`_
+
+Data Requirement Type
+---------------------
+
+* `Create Data Requirement Type <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_type/01-create.md>`_
+* `Edit Data Requirement Type <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_type/02-edit.md>`_
+* `Delete Data Requirement Type <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_type/03-delete.md>`_
+* `Deactivate Data Requirement Type <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_type/04-deactivate.md>`_
+* `Activate Data Requirement Type <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_type/05-activate.md>`_
+
+Data Requirement Package Type
+-----------------------------
+
+* `Create Data Requirement Package Type <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_package_type/01-create.md>`_
+* `Edit Data Requirement Package Type <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_package_type/02-edit.md>`_
+* `Delete Data Requirement Package Type <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_package_type/03-delete.md>`_
+* `Deactivate Data Requirement Package Type <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_package_type/04-deactivate.md>`_
+* `Activate Data Requirement Package Type <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_package_type/05-activate.md>`_
+
+Data Requirement
+----------------
+
+* `Create Data Requirement <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement/01-create.md>`_
+* `Edit Data Requirement <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement/02-edit.md>`_
+* `Delete Data Requirement <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement/03-delete.md>`_
+* `Confirm Data Requirement <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement/04-confirm.md>`_
+* `Approve Data Requirement <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement/05-approve.md>`_
+* `Reject Data Requirement <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement/06-reject.md>`_
+* `Start Data Requirement <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement/07-start.md>`_
+* `Cancel Data Requirement <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement/10-cancel.md>`_
+* `Restart Data Requirement <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement/12-restart.md>`_
+* `Reset Document Number of Data Requirement <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement/13-reset-number.md>`_
+* `Restart Approval of Data Requirement <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement/14-restart-approval.md>`_
+
+Data Requirement Package
+------------------------
+
+* `Create Data Requirement Package <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_package/01-create.md>`_
+* `Edit Data Requirement Package <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_package/02-edit.md>`_
+* `Delete Data Requirement Package <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_package/03-delete.md>`_
+* `Confirm Data Requirement Package <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_package/04-confirm.md>`_
+* `Approve Data Requirement Package <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_package/05-approve.md>`_
+* `Reject Data Requirement Package <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_package/06-reject.md>`_
+* `Cancel Data Requirement Package <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_package/10-cancel.md>`_
+* `Restart Data Requirement Package <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_package/12-restart.md>`_
+* `Reset Document Number of Data Requirement Package <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_package/13-reset-number.md>`_
+* `Restart Approval of Data Requirement Package <https://github.com/open-synergy/ssi-mixin/blob/14.0/ssi_data_requirement_mixin/docs/data_requirement_package/14-restart-approval.md>`_
+
+
 Installation
 ============
 
