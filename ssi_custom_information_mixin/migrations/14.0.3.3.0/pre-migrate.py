@@ -2,7 +2,7 @@
 # Copyright 2027 PT. Simetri Sinergi Indonesia
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 #
-# Migration: 14.0.3.2.3 -> 14.0.3.2.4
+# Migration: 14.0.3.2.3 -> 14.0.3.3.0
 #
 # Changes: the uniqueness of custom_info.template (name, model) and
 #          custom_info.template_detail (template, property) is now enforced
