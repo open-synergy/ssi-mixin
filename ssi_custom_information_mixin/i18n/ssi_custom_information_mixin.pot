@@ -14,6 +14,28 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: ssi_custom_information_mixin
+#: code:addons/ssi_custom_information_mixin/models/custom_info_template.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Save custom information template\n"
+"Database ID: %s\n"
+"Problem: Another template with that name exists for that model.\n"
+"Solution: Use another name or edit the existing template.\n"
+msgstr ""
+
+#. module: ssi_custom_information_mixin
+#: code:addons/ssi_custom_information_mixin/models/custom_info_template_detail.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Save custom information template line\n"
+"Database ID: %s\n"
+"Problem: Another Property with that name exists for that Template.\n"
+"Solution: Remove the duplicated property line.\n"
+msgstr ""
+
+#. module: ssi_custom_information_mixin
 #: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_category__active
 #: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option__active
 #: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_option_set__active
@@ -30,16 +52,6 @@ msgstr ""
 #. module: ssi_custom_information_mixin
 #: model:custom_info.property,name:ssi_custom_information_mixin.prop_haters
 msgid "Amount of people that hates him/her for being so smart"
-msgstr ""
-
-#. module: ssi_custom_information_mixin
-#: model:ir.model.constraint,message:ssi_custom_information_mixin.constraint_custom_info_template_detail_template_property
-msgid "Another Property with that name exists for that Template."
-msgstr ""
-
-#. module: ssi_custom_information_mixin
-#: model:ir.model.constraint,message:ssi_custom_information_mixin.constraint_custom_info_template_name_model
-msgid "Another template with that name exists for that model."
 msgstr ""
 
 #. module: ssi_custom_information_mixin
