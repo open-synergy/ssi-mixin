@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-11-17 08:47+0000\n"
-"PO-Revision-Date: 2027-01-01 07:06+0000\n"
+"PO-Revision-Date: 2027-01-01 07:36+0000\n"
 "Last-Translator: \"Claude (MCP Weblate)\" <claude-tutur@tutur.undagi.io>\n"
 "Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-mixin-14/"
 "ssi_transaction_done_mixin/id/>\n"
@@ -137,7 +137,7 @@ msgstr "Pengikut"
 #. module: ssi_transaction_done_mixin
 #: model:ir.model.fields,field_description:ssi_transaction_done_mixin.field_mixin_transaction_done__message_channel_ids
 msgid "Followers (Channels)"
-msgstr "Pengikut (Kanal)"
+msgstr "Pengikut (Saluran)"
 
 #. module: ssi_transaction_done_mixin
 #: model:ir.model.fields,field_description:ssi_transaction_done_mixin.field_mixin_transaction_done__message_partner_ids

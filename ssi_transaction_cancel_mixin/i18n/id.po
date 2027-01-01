@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-11-17 08:42+0000\n"
-"PO-Revision-Date: 2027-01-01 07:06+0000\n"
+"PO-Revision-Date: 2027-01-01 07:36+0000\n"
 "Last-Translator: \"Claude (MCP Weblate)\" <claude-tutur@tutur.undagi.io>\n"
 "Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-mixin-14/"
 "ssi_transaction_cancel_mixin/id/>\n"
@@ -249,7 +249,7 @@ msgstr "Ikon untuk menandai aktivitas pengecualian."
 #: model:ir.model.fields,help:ssi_transaction_cancel_mixin.field_mixin_transaction_cancel__message_needaction
 #: model:ir.model.fields,help:ssi_transaction_cancel_mixin.field_mixin_transaction_cancel__message_unread
 msgid "If checked, new messages require your attention."
-msgstr "Jika dicentang, ada pesan baru yang memerlukan perhatian Anda."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
 
 #. module: ssi_transaction_cancel_mixin
 #: model:ir.model.fields,help:ssi_transaction_cancel_mixin.field_mixin_transaction_cancel__message_has_error
@@ -267,7 +267,7 @@ msgstr "Adalah Pengikut"
 #: model:ir.model.fields,field_description:ssi_transaction_cancel_mixin.field_ir_model____last_update
 #: model:ir.model.fields,field_description:ssi_transaction_cancel_mixin.field_mixin_transaction_cancel____last_update
 msgid "Last Modified on"
-msgstr "Terakhir Dimodifikasi pada"
+msgstr "Terakhir Diubah pada"
 
 #. module: ssi_transaction_cancel_mixin
 #: model:ir.model.fields,field_description:ssi_transaction_cancel_mixin.field_base_cancel_reason__write_uid
