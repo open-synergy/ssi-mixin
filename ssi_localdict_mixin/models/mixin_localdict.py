@@ -23,6 +23,19 @@ class MixinLocaldict(models.AbstractModel):
     _description = "Mixin for Object With Localdict"
 
     def _get_default_localdict(self):
+        """Return the default ``safe_eval`` localdict for this record.
+
+        The dictionary holds ``env``, ``document`` (this record),
+        ``time``, ``datetime``, ``dateutil``, ``timezone`` (the
+        ``pytz.timezone`` function), ``float_compare``, ``b64encode``
+        and ``b64decode``.
+
+        Extension point: override and update the result of ``super``
+        to expose more names to the evaluated Python code.
+
+        :return: dict of names available to the evaluated code
+        :raises ValueError: if ``self`` is not a single record
+        """
         self.ensure_one()
         return {
             "env": self.env,
