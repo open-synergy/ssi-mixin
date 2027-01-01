@@ -1377,7 +1377,5 @@ msgstr ""
 "* Status lain (mis. confirmed, done, cancel) ditambahkan oleh modul mixin\n"
 "  turunan (seperti mixin confirm/done/cancel) melalui 'selection_add'."
 
-#. module: ssi_data_requirement_mixin
-#: model_terms:ir.ui.view,arch_db:ssi_data_requirement_mixin.add_data_requirement_view_form
-msgid "or"
-msgstr "atau"
+#~ msgid "or"
+#~ msgstr "atau"
