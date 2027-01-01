@@ -20,6 +20,15 @@ class MixinCompanyCurrency(models.AbstractModel):
 
     @api.model
     def _default_company_id(self):
+        """Return the default value of ``company_id``.
+
+        The value is the ``company_id`` of the current user record, not
+        ``self.env.company`` (the company currently selected in the UI).
+        Extension point: override in an inheriting model to pick another
+        company.
+
+        :return: database ID of a ``res.company`` record
+        """
         return self.env.user.company_id.id
 
     company_id = fields.Many2one(
