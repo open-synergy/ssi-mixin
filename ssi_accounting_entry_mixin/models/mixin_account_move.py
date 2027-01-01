@@ -2,7 +2,7 @@
 # Copyright 2022 PT. Simetri Sinergi Indonesia
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from odoo import fields, models
+from odoo import models
 
 
 class MixinAccountMove(models.AbstractModel):
@@ -35,6 +35,11 @@ class MixinAccountMove(models.AbstractModel):
     _quantity_field_name = False
 
     def _create_standard_move(self):
+        """Create the journal entry of this record and link it.
+
+        The ``account.move`` is created without balance validation, then stored
+        in the field named by ``_move_id_field_name``.
+        """
         self.ensure_one()
         Move = self.env["account.move"]
         move = Move.with_context(check_move_validity=False).create(
@@ -47,11 +52,18 @@ class MixinAccountMove(models.AbstractModel):
         )
 
     def _post_standard_move(self):
+        """Post the journal entry linked to this record."""
         self.ensure_one()
         move = getattr(self, self._move_id_field_name)
         move.action_post()
 
     def _prepare_standard_move(self):
+        """Build the ``account.move`` values for this record.
+
+        Extension point: override to add values to the journal entry header.
+
+        :return: dict of ``account.move`` values
+        """
         self.ensure_one()
         return {
             "name": self._get_standard_accounting_entry_number(),
@@ -60,12 +72,24 @@ class MixinAccountMove(models.AbstractModel):
         }
 
     def _get_standard_accounting_entry_number(self):
+        """Return the number to use as the journal entry name.
+
+        :return: value of the ``_number_field_name`` field, or ``"/"`` when that
+            field is not configured or does not exist
+        """
         result = "/"
         if self._number_field_name and hasattr(self, self._number_field_name):
             result = getattr(self, self._number_field_name)
         return result
 
     def _delete_standard_move(self):
+        """Unlink, cancel, and delete the journal entry of this record.
+
+        The link field is cleared before the ``account.move`` is cancelled and
+        force-deleted.
+
+        :return: ``True`` when there is no journal entry, otherwise ``None``
+        """
         self.ensure_one()
         move = getattr(self, self._move_id_field_name)
 
@@ -81,6 +105,11 @@ class MixinAccountMove(models.AbstractModel):
         move.with_context(force_delete=True).unlink()
 
     def _get_standard_tax_lines(self):
+        """Return the tax lines of this record.
+
+        :return: recordset held by ``_tax_lines_field_name``, or ``False`` when
+            that field is not configured or does not exist
+        """
         self.ensure_one()
         result = False
         if self._tax_lines_field_name and hasattr(self, self._tax_lines_field_name):
@@ -88,6 +117,11 @@ class MixinAccountMove(models.AbstractModel):
         return result
 
     def _recompute_standard_tax(self):
+        """Replace the tax lines of this record with freshly computed ones.
+
+        The existing tax lines are deleted and the new ones are written to the
+        ``tax_ids`` field.
+        """
         self.ensure_one()
 
         tax_lines = self._get_standard_tax_lines()
@@ -101,6 +135,14 @@ class MixinAccountMove(models.AbstractModel):
         self.write({"tax_ids": list_tax})
 
     def _get_standard_tax_values(self):
+        """Return the grouped tax values of this record.
+
+        Taxes are taken from the record itself when ``_tax_on_self`` is set (the
+        inheriting model must then provide ``_get_standard_tax_on_self``),
+        otherwise from the source recordset.
+
+        :return: dict of tax line values keyed by tax grouping key
+        """
         self.ensure_one()
         tax_grouped = {}
 
@@ -111,6 +153,13 @@ class MixinAccountMove(models.AbstractModel):
         return tax_grouped
 
     def _get_standard_tax_on_recordset(self):
+        """Compute and group the taxes of the source lines of this record.
+
+        The source lines are read from ``_tax_source_recordset_field_name``. The
+        quantity defaults to 1.0 when no quantity field is available.
+
+        :return: dict of tax line values keyed by tax grouping key
+        """
         self.ensure_one()
         cur = getattr(self, self._currency_id_field_name)
         round_curr = cur.round
@@ -136,6 +185,13 @@ class MixinAccountMove(models.AbstractModel):
         return tax_grouped
 
     def _get_standard_tax_grouping_key(self, tax_line):
+        """Build the key used to merge tax lines.
+
+        Extension point: override to group by additional values.
+
+        :param tax_line: dict of tax line values
+        :return: string made of the tax, account, and analytic account IDs
+        """
         self.ensure_one()
         return (
             str(tax_line["tax_id"])
@@ -146,6 +202,14 @@ class MixinAccountMove(models.AbstractModel):
         )
 
     def _prepare_standard_tax_line_values(self, record, tax):
+        """Build the tax line values for one computed tax of a source line.
+
+        Extension point: override to add values to the tax line.
+
+        :param record: source line the tax is computed from
+        :param tax: dict of one tax returned by ``account.tax.compute_all``
+        :return: dict of tax line values
+        """
         self.ensure_one()
         vals = {
             "name": tax["name"],
@@ -157,66 +221,3 @@ class MixinAccountMove(models.AbstractModel):
             "analytic_account_id": record.analytic_account_id.id,
         }
         return vals
-
-
-class MixinTransactionAccountMoveWithField(models.AbstractModel):
-    """
-    Combines ``mixin.account_move`` with ``mixin.transaction`` and adds the
-    concrete Odoo fields required to store a journal entry on a transactional
-    record (``journal_id``, ``account_id``, ``analytic_account_id``,
-    ``move_id``, ``move_line_id``, and a ``realized`` computed flag).
-    """
-
-    _name = "mixin.transaction_account_move_with_field"
-    _description = "Accounting Entry Header Mixin - With Field"
-    _inherit = [
-        "mixin.account_move",
-        "mixin.transaction",
-    ]
-    _journal_id_field_name = "journal_id"
-    _move_id_field_name = "move_id"
-    _currency_id_field_name = "currency_id"
-    _company_currency_id_field_name = "company_currency_id"
-    _number_field_name = "name"
-    _type_id_field_name = "type_id"
-
-    # Accounting
-    currency_id = fields.Many2one(
-        comodel_name="res.currency",
-        string="Currency",
-        required=True,
-        ondelete="restrict",
-        readonly=True,
-        states={"draft": [("readonly", False)]},
-    )
-    journal_id = fields.Many2one(
-        comodel_name="account.journal",
-        string="Journal",
-        required=True,
-        ondelete="restrict",
-        readonly=True,
-        states={"draft": [("readonly", False)]},
-    )
-    analytic_account_id = fields.Many2one(
-        comodel_name="account.analytic.account",
-        string="Analytic Account",
-        required=False,
-        ondelete="restrict",
-        readonly=True,
-        states={"draft": [("readonly", False)]},
-    )
-    account_id = fields.Many2one(
-        comodel_name="account.account",
-        string="Account",
-        required=True,
-        ondelete="restrict",
-        readonly=True,
-        states={"draft": [("readonly", False)]},
-    )
-    move_id = fields.Many2one(comodel_name="account.move", string="Move", readonly=True)
-    move_line_id = fields.Many2one(
-        comodel_name="account.move.line", string="Move Line", readonly=True
-    )
-    realized = fields.Boolean(
-        related="move_line_id.reconciled", string="Realized", store=True
-    )

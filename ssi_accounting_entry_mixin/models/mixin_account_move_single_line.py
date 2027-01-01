@@ -2,7 +2,7 @@
 # Copyright 2022 PT. Simetri Sinergi Indonesia
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from odoo import fields, models
+from odoo import models
 
 
 class MixinAccountMoveSingleLine(models.AbstractModel):
@@ -40,6 +40,13 @@ class MixinAccountMoveSingleLine(models.AbstractModel):
     _normal_amount = "debit"
 
     def _create_standard_ml(self):
+        """Create the journal item of this record.
+
+        The item is created without balance validation. No field of this record
+        is written.
+
+        :return: the new ``account.move.line`` record
+        """
         self.ensure_one()
         ML = self.env["account.move.line"]
         ml = ML.with_context(check_move_validity=False).create(
@@ -48,6 +55,12 @@ class MixinAccountMoveSingleLine(models.AbstractModel):
         return ml
 
     def _prepare_standard_ml(self):
+        """Build the ``account.move.line`` values for this record.
+
+        Extension point: override to add values to the journal item.
+
+        :return: dict of ``account.move.line`` values
+        """
         self.ensure_one()
         debit, credit, amount_currency = self._get_standard_amount()
         partner = self._get_standard_partner()
@@ -77,11 +90,20 @@ class MixinAccountMoveSingleLine(models.AbstractModel):
         }
 
     def _get_standard_move(self):
+        """Return the journal entry the journal item belongs to.
+
+        :return: ``account.move`` held by ``_move_id_field_name``
+        """
         self.ensure_one()
         move = getattr(self, self._move_id_field_name)
         return move
 
     def _get_standard_product(self):
+        """Return the product of the journal item.
+
+        :return: value of the field named by ``_product_id_field_name``, or
+            ``False`` when it is not configured or does not exist
+        """
         self.ensure_one()
         result = False
         if self._product_id_field_name and hasattr(self, self._product_id_field_name):
@@ -89,6 +111,11 @@ class MixinAccountMoveSingleLine(models.AbstractModel):
         return result
 
     def _get_standard_partner(self):
+        """Return the partner of the journal item.
+
+        :return: value of the field named by ``_partner_id_field_name``, or
+            ``False`` when it is not configured or does not exist
+        """
         self.ensure_one()
         result = False
         if self._partner_id_field_name and hasattr(self, self._partner_id_field_name):
@@ -96,6 +123,11 @@ class MixinAccountMoveSingleLine(models.AbstractModel):
         return result
 
     def _get_standard_uom(self):
+        """Return the unit of measure of the journal item.
+
+        :return: value of the field named by ``_uom_id_field_name``, or
+            ``False`` when it is not configured or does not exist
+        """
         self.ensure_one()
         result = False
         if self._uom_id_field_name and hasattr(self, self._uom_id_field_name):
@@ -103,6 +135,11 @@ class MixinAccountMoveSingleLine(models.AbstractModel):
         return result
 
     def _get_standard_quantity(self):
+        """Return the quantity of the journal item.
+
+        :return: value of the field named by ``_quantity_field_name``, or
+            ``0.0`` when it is not configured or does not exist
+        """
         self.ensure_one()
         result = 0.0
         if self._quantity_field_name and hasattr(self, self._quantity_field_name):
@@ -110,6 +147,11 @@ class MixinAccountMoveSingleLine(models.AbstractModel):
         return result
 
     def _get_standard_price_unit(self):
+        """Return the unit price of the journal item.
+
+        :return: value of the field named by ``_price_unit_field_name``, or
+            ``0.0`` when it is not configured or does not exist
+        """
         self.ensure_one()
         result = 0.0
         if self._price_unit_field_name and hasattr(self, self._price_unit_field_name):
@@ -117,6 +159,11 @@ class MixinAccountMoveSingleLine(models.AbstractModel):
         return result
 
     def _get_standard_label(self):
+        """Return the label of the journal item.
+
+        :return: value of the field named by ``_label_field_name``, or
+            ``False`` when it is not configured or does not exist
+        """
         self.ensure_one()
         result = False
         if self._label_field_name and hasattr(self, self._label_field_name):
@@ -124,6 +171,15 @@ class MixinAccountMoveSingleLine(models.AbstractModel):
         return result
 
     def _get_standard_date_due(self):
+        """Return the due date of the journal item.
+
+        A date is only returned when ``_need_date_due`` is set. When the field
+        named by ``_date_due_field_name`` gives nothing, the field named by
+        ``_accounting_date_field_name`` is read; the inheriting model has to
+        define that attribute.
+
+        :return: due date, or ``False`` when no due date is needed
+        """
         self.ensure_one()
         result = False
 
@@ -138,6 +194,11 @@ class MixinAccountMoveSingleLine(models.AbstractModel):
         return result
 
     def _get_standard_aa(self):
+        """Return the analytic account of the journal item.
+
+        :return: value of the field named by ``_analytic_account_id_field_name``, or
+            ``False`` when it is not configured or does not exist
+        """
         self.ensure_one()
         result = False
         if self._analytic_account_id_field_name and hasattr(
@@ -147,6 +208,15 @@ class MixinAccountMoveSingleLine(models.AbstractModel):
         return result
 
     def _get_standard_amount(self):
+        """Compute the debit, credit, and currency amount of the journal item.
+
+        The absolute amount is converted to the company currency.
+        ``_normal_amount`` decides the side of a positive amount; a negative
+        amount is booked on the opposite side. With a ``"credit"`` normal amount
+        the sign of the currency amount is inverted.
+
+        :return: tuple of debit, credit, and amount in currency
+        """
         self.ensure_one()
         debit = credit = amount = 0.0
         amount_currency = getattr(self, self._amount_currency_field_name)
@@ -172,46 +242,3 @@ class MixinAccountMoveSingleLine(models.AbstractModel):
             amount_currency *= -1
 
         return debit, credit, amount_currency
-
-
-class MixinAccountMoveSingleLineWithField(models.AbstractModel):
-    """
-    Extends ``mixin.account_move_single_line`` with concrete fields that link
-    back to the source move line (``source_move_line_id``) and the resulting
-    move line (``move_line_id``), together with convenience related fields for
-    the source entry's move, partner, and date.
-    """
-
-    _name = "mixin.account_move_single_line_with_field"
-    _description = "Accounting Move Single Line With Field Mixin"
-    _inherit = [
-        "mixin.account_move_single_line",
-    ]
-
-    source_move_line_id = fields.Many2one(
-        string="Source Journal Item",
-        comodel_name="account.move.line",
-        readonly=True,
-    )
-    source_move_id = fields.Many2one(
-        string="Source Journal Entry",
-        comodel_name="account.move",
-        related="source_move_line_id.move_id",
-        store=True,
-    )
-    source_partner_id = fields.Many2one(
-        string="Source Partner",
-        comodel_name="res.partner",
-        related="source_move_line_id.partner_id",
-        store=True,
-    )
-    source_date = fields.Date(
-        string="Source Date",
-        related="source_move_line_id.date",
-        store=True,
-    )
-    move_line_id = fields.Many2one(
-        string="Journal Item",
-        comodel_name="account.move.line",
-        readonly=True,
-    )

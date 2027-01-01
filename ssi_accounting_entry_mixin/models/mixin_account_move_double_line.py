@@ -2,7 +2,7 @@
 # Copyright 2022 PT. Simetri Sinergi Indonesia
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from odoo import api, fields, models
+from odoo import models
 
 
 class MixinAccountMoveDoubleLine(models.AbstractModel):
@@ -56,6 +56,13 @@ class MixinAccountMoveDoubleLine(models.AbstractModel):
     _credit_date_due_field_name = "date_due"
 
     def _create_standard_ml(self):
+        """Create the debit and credit journal items of this record.
+
+        Both items are created without balance validation. The result fields of
+        this record are not written.
+
+        :return: tuple of debit and credit ``account.move.line`` records
+        """
         self.ensure_one()
         ML = self.env["account.move.line"]
         debit_ml = ML.with_context(check_move_validity=False).create(
@@ -67,6 +74,13 @@ class MixinAccountMoveDoubleLine(models.AbstractModel):
         return debit_ml, credit_ml
 
     def _prepare_standard_ml(self, direction):
+        """Build the ``account.move.line`` values for one side.
+
+        Extension point: override to add values to the journal items.
+
+        :param direction: ``"debit"`` or ``"credit"``
+        :return: dict of ``account.move.line`` values
+        """
         self.ensure_one()
         debit, credit, amount_currency = self._get_standard_amount(direction)
         partner = self._get_standard_partner(direction)
@@ -97,11 +111,22 @@ class MixinAccountMoveDoubleLine(models.AbstractModel):
         }
 
     def _get_standard_move(self):
+        """Return the journal entry the journal items belong to.
+
+        :return: ``account.move`` held by ``_move_id_field_name``
+        """
         self.ensure_one()
         move = getattr(self, self._move_id_field_name)
         return move
 
     def _get_standard_account(self, direction):
+        """Return the account of the journal item for one side.
+
+        :param direction: ``"debit"`` or ``"credit"``
+        :return: value of the field named by ``_debit_account_id_field_name``
+            or ``_credit_account_id_field_name``, or ``False`` when it is not
+            configured or does not exist
+        """
         self.ensure_one()
         result = False
         if direction == "debit":
@@ -117,6 +142,13 @@ class MixinAccountMoveDoubleLine(models.AbstractModel):
         return result
 
     def _get_standard_product(self, direction):
+        """Return the product of the journal item for one side.
+
+        :param direction: ``"debit"`` or ``"credit"``
+        :return: value of the field named by ``_debit_product_id_field_name``
+            or ``_credit_product_id_field_name``, or ``False`` when it is not
+            configured or does not exist
+        """
         self.ensure_one()
         result = False
         if direction == "debit":
@@ -132,6 +164,13 @@ class MixinAccountMoveDoubleLine(models.AbstractModel):
         return result
 
     def _get_standard_partner(self, direction):
+        """Return the partner of the journal item for one side.
+
+        :param direction: ``"debit"`` or ``"credit"``
+        :return: value of the field named by ``_debit_partner_id_field_name``
+            or ``_credit_partner_id_field_name``, or ``False`` when it is not
+            configured or does not exist
+        """
         self.ensure_one()
         result = False
         if direction == "debit":
@@ -148,6 +187,13 @@ class MixinAccountMoveDoubleLine(models.AbstractModel):
         return result
 
     def _get_standard_uom(self, direction):
+        """Return the unit of measure of the journal item for one side.
+
+        :param direction: ``"debit"`` or ``"credit"``
+        :return: value of the field named by ``_debit_uom_id_field_name``
+            or ``_credit_uom_id_field_name``, or ``False`` when it is not
+            configured or does not exist
+        """
         self.ensure_one()
         result = False
         if direction == "debit":
@@ -163,6 +209,13 @@ class MixinAccountMoveDoubleLine(models.AbstractModel):
         return result
 
     def _get_standard_quantity(self, direction):
+        """Return the quantity of the journal item for one side.
+
+        :param direction: ``"debit"`` or ``"credit"``
+        :return: value of the field named by ``_debit_quantity_field_name``
+            or ``_credit_quantity_field_name``, or ``0.0`` when it is not
+            configured or does not exist
+        """
         self.ensure_one()
         result = 0.0
         if direction == "debit":
@@ -178,6 +231,13 @@ class MixinAccountMoveDoubleLine(models.AbstractModel):
         return result
 
     def _get_standard_price_unit(self, direction):
+        """Return the unit price of the journal item for one side.
+
+        :param direction: ``"debit"`` or ``"credit"``
+        :return: value of the field named by ``_debit_price_unit_field_name``
+            or ``_credit_price_unit_field_name``, or ``0.0`` when it is not
+            configured or does not exist
+        """
         self.ensure_one()
         result = 0.0
         if direction == "debit":
@@ -193,6 +253,13 @@ class MixinAccountMoveDoubleLine(models.AbstractModel):
         return result
 
     def _get_standard_label(self, direction):
+        """Return the label of the journal item for one side.
+
+        :param direction: ``"debit"`` or ``"credit"``
+        :return: value of the field named by ``_debit_label_field_name``
+            or ``_credit_label_field_name``, or ``False`` when it is not
+            configured or does not exist
+        """
         self.ensure_one()
         result = False
         if direction == "debit":
@@ -208,6 +275,17 @@ class MixinAccountMoveDoubleLine(models.AbstractModel):
         return result
 
     def _get_standard_date_due(self, direction):
+        """Return the due date of the journal item for one side.
+
+        A date is only returned when ``_debit_need_date_due`` or
+        ``_credit_need_date_due`` is set. When the due date field gives nothing,
+        the field named by ``_debit_accounting_date_field_name`` or
+        ``_credit_accounting_date_field_name`` is read; the inheriting model has
+        to define that attribute.
+
+        :param direction: ``"debit"`` or ``"credit"``
+        :return: due date, or ``False`` when no due date is needed
+        """
         self.ensure_one()
         result = False
 
@@ -236,6 +314,13 @@ class MixinAccountMoveDoubleLine(models.AbstractModel):
         return result
 
     def _get_standard_aa(self, direction):
+        """Return the analytic account of the journal item for one side.
+
+        :param direction: ``"debit"`` or ``"credit"``
+        :return: value of the field named by ``_debit_analytic_account_id_field_name``
+            or ``_credit_analytic_account_id_field_name``, or ``False`` when it is not
+            configured or does not exist
+        """
         self.ensure_one()
         result = False
         if direction == "debit":
@@ -251,6 +336,15 @@ class MixinAccountMoveDoubleLine(models.AbstractModel):
         return result
 
     def _get_standard_amount(self, direction):
+        """Compute the debit, credit, and currency amount of one side.
+
+        The absolute amount is converted to the company currency. A negative
+        amount is booked on the opposite side, and the currency amount of the
+        credit side has its sign inverted.
+
+        :param direction: ``"debit"`` or ``"credit"``
+        :return: tuple of debit, credit, and amount in currency
+        """
         self.ensure_one()
         debit = credit = amount = 0.0
         if direction == "debit":
@@ -281,58 +375,3 @@ class MixinAccountMoveDoubleLine(models.AbstractModel):
             amount_currency *= -1
 
         return debit, credit, amount_currency
-
-
-class MixinAccountMoveDoubleLineWithField(models.AbstractModel):
-    """
-    Extends ``mixin.account_move_double_line`` with concrete storage fields
-    for the resulting debit and credit ``account.move.line`` records, plus a
-    convenience ``debit_credit_realized`` boolean that becomes ``True`` once
-    both lines are fully reconciled.
-    """
-
-    _name = "mixin.account_move_double_line_with_field"
-    _description = "Accounting Move Double Line With Field Mixin"
-    _inherit = [
-        "mixin.account_move_double_line",
-    ]
-
-    debit_result_move_line_id = fields.Many2one(
-        string="Debit Journal Item",
-        comodel_name="account.move.line",
-        readonly=True,
-    )
-    debit_realized = fields.Boolean(
-        related="debit_result_move_line_id.reconciled",
-        string="Debit Journal Item Realized",
-        store=True,
-    )
-    credit_result_move_line_id = fields.Many2one(
-        string="Credit Journal Item",
-        comodel_name="account.move.line",
-        readonly=True,
-    )
-    credit_realized = fields.Boolean(
-        related="credit_result_move_line_id.reconciled",
-        string="Credit Journal Item Realized",
-        store=True,
-    )
-    debit_credit_realized = fields.Boolean(
-        string="Debit and Credit Journal Item Realized",
-        compute="_compute_debit_credit_realized",
-        store=True,
-        compute_sudo=True,
-    )
-
-    @api.depends(
-        "debit_realized",
-        "credit_realized",
-        "credit_result_move_line_id.reconciled",
-        "debit_result_move_line_id.reconciled",
-    )
-    def _compute_debit_credit_realized(self):
-        for record in self:
-            result = False
-            if record.debit_realized and record.credit_realized:
-                result = True
-            record.debit_credit_realized = result
