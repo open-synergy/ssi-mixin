@@ -23,7 +23,7 @@ addon | version | maintainers | summary
 [ssi_backend_mixin](ssi_backend_mixin/) | 14.0.1.0.2 |  | Backend Mixin
 [ssi_company_currency_mixin](ssi_company_currency_mixin/) | 14.0.1.1.1 |  | Company Currency Mixin
 [ssi_currency_mixin](ssi_currency_mixin/) | 14.0.1.2.1 |  | Currency Mixin
-[ssi_custom_information_mixin](ssi_custom_information_mixin/) | 14.0.3.2.3 |  | Custom Information Mixin
+[ssi_custom_information_mixin](ssi_custom_information_mixin/) | 14.0.3.3.0 |  | Custom Information Mixin
 [ssi_data_requirement_mixin](ssi_data_requirement_mixin/) | 14.0.3.9.3 |  | Data Requirement Mixin
 [ssi_data_requirement_mixin_operating_unit](ssi_data_requirement_mixin_operating_unit/) | 14.0.1.1.1 |  | Data Requirement Mixin + Operating Unit
 [ssi_decorator](ssi_decorator/) | 14.0.1.5.2 |  | SSI - Decorator
