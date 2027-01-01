@@ -10,6 +10,8 @@
 ## Pre-Condition
 
 - **Record:** Status is **In Progress**.
+- **Record:** **URL** is filled in when **Mode** is **URL**, or **Attachment** when
+  **Mode** is **Attachment**.
 - **Config:** An active `policy.template` for this model grants `confirm_ok` for state
   `open` to the actor's group.
 - **Config:** An active `approval.template` for this model matches the record.

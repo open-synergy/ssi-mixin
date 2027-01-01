@@ -57,6 +57,7 @@ class TestUiDataRequirement(HttpSavepointCase):
                 "contact_partner_id": cls.contact.id,
                 "type_id": cls.data_type.id,
                 "date_commitment": "2030-01-15",
+                "url": "https://example.com/tour",
                 "user_id": cls.admin.id,
             }
         )
