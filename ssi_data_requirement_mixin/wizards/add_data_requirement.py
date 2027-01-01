@@ -8,11 +8,17 @@ from odoo import api, fields, models
 
 
 class AddDataRequirement(models.TransientModel):
+    """Wizard adding one data requirement to the active document."""
+
     _name = "add_data_requirement"
     _description = "Add Data Requirement"
 
     @api.model
     def _default_model_id(self):
+        """Return the ``ir.model`` of the active document.
+
+        :return: ``ir.model`` record, or ``False``
+        """
         result = False
         model_name = self.env.context.get("active_model", False)
         if model_name:
@@ -28,6 +34,7 @@ class AddDataRequirement(models.TransientModel):
 
     @api.model
     def _default_res_id(self):
+        """Return the id of the active document, ``0`` when absent."""
         return self.env.context.get("active_id", 0)
 
     model_id = fields.Many2one(
@@ -59,11 +66,19 @@ class AddDataRequirement(models.TransientModel):
         self.type_id = False
 
     def action_confirm(self):
+        """Create the data requirement and open its form.
+
+        :return: window action
+        """
         for record in self:
             result = record._confirm_wizard()
         return result
 
     def _confirm_wizard(self):
+        """Create the data requirement and build the action to open it.
+
+        :return: window action dict
+        """
         self.ensure_one()
         data_requirement = self._create_data_requirement()
         waction = self.env.ref(
@@ -83,6 +98,12 @@ class AddDataRequirement(models.TransientModel):
         return waction
 
     def _prepare_data_requirement(self):
+        """Build the ``data_requirement`` values from the active document.
+
+        Extension point for glue modules.
+
+        :return: dict of ``data_requirement`` values
+        """
         self.ensure_one()
         mixin = self.env[self.model_id.model].browse([self.res_id])[0]
         commercial_partner = getattr(mixin, mixin._data_requirement_partner_field_name)
@@ -106,6 +127,10 @@ class AddDataRequirement(models.TransientModel):
         }
 
     def _create_data_requirement(self):
+        """Create the data requirement and link it to the active document.
+
+        :return: the new ``data_requirement`` record
+        """
         self.ensure_one()
         data = self._prepare_data_requirement()
         DR = self.env["data_requirement"]  # pylint: disable=invalid-name

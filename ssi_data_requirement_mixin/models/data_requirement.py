@@ -199,6 +199,10 @@ class DataRequirement(models.Model):
 
     @api.model
     def _default_date(self):
+        """Return today's date as the default request date.
+
+        :return: a ``date`` value
+        """
         return fields.Date.today()
 
     @api.model
@@ -213,6 +217,7 @@ class DataRequirement(models.Model):
             "restart_ok",
             "restart_approval_ok",
             "manual_number_ok",
+            "done_ok",
         ]
         res += policy_field
         return res
@@ -230,6 +235,7 @@ class DataRequirement(models.Model):
         "date",
     )
     def onchange_date_commitment(self):
+        """Recompute ``date_commitment`` from ``duration_id`` and ``date``."""
         self.date_commitment = False
         if self.duration_id:
             self.date_commitment = self.duration_id.get_duration(self.date)
@@ -260,6 +266,10 @@ class DataRequirement(models.Model):
 
     @ssi_decorator.post_done_action()
     def _update_date_submit(self):
+        """Stamp ``date_submit`` with today when the document is done.
+
+        Runs as a ``post_done_action`` hook and keeps a value already set.
+        """
         self.ensure_one()
         if not self.date_submit:
             self.write(

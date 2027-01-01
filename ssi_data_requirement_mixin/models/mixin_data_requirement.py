@@ -60,6 +60,7 @@ class MixinDataRequirement(models.AbstractModel):
     )
 
     def _compute_allowed_partner_id(self):
+        """Set the commercial partner whose data may be requested."""
         for record in self:
             result = False
 
@@ -78,6 +79,11 @@ class MixinDataRequirement(models.AbstractModel):
         "data_requirement_document_ids.data_requirement_id.state",
     )
     def _compute_data_requirement_status(self):
+        """Derive the fulfilment status from the linked data requirements.
+
+        ``not_needed`` without data requirements, ``done`` when all of them are
+        done, otherwise ``open``.
+        """
         for record in self:
             result = "not_needed"
             drs = record.data_requirement_document_ids.mapped("data_requirement_id")
@@ -101,6 +107,11 @@ class MixinDataRequirement(models.AbstractModel):
 
     @ssi_decorator.insert_on_search_view()
     def _data_requirement_insert_search_element(self, view_arch):
+        """Add data requirement filters to the search view when enabled.
+
+        :param view_arch: search view arch
+        :return: the possibly extended arch
+        """
         if self._data_requirement_create_filter:
             view_arch = self._add_view_element(
                 view_arch=view_arch,
@@ -112,6 +123,11 @@ class MixinDataRequirement(models.AbstractModel):
 
     @ssi_decorator.insert_on_form_view()
     def _data_requirement_insert_form_element(self, view_arch):
+        """Add the Data Requirements page to the form view when enabled.
+
+        :param view_arch: form view arch
+        :return: the possibly extended arch
+        """
         if self._data_requirement_create_page:
             view_arch = self._add_view_element(
                 view_arch=view_arch,
@@ -122,20 +138,33 @@ class MixinDataRequirement(models.AbstractModel):
         return view_arch
 
     def action_create_data_requirement(self):
+        """Create the data requirements set up by the configurator."""
         for record in self.sudo():
             record._create_data_requirement()
 
     def action_open_data_requirement(self):
+        """Open the data requirements linked to this record.
+
+        :return: window action
+        """
         for record in self.sudo():
             result = record._open_data_requirement()
         return result
 
     def action_add_data_requirement(self):
+        """Open the wizard adding one data requirement.
+
+        :return: window action
+        """
         for record in self.sudo():
             result = record._add_data_requirement()
         return result
 
     def _add_data_requirement(self):
+        """Read the Add Data Requirement window action.
+
+        :return: window action dict
+        """
         self.ensure_one()
         waction = self.env.ref(
             "ssi_data_requirement_mixin.add_data_requirement_action"
@@ -143,6 +172,10 @@ class MixinDataRequirement(models.AbstractModel):
         return waction
 
     def _open_data_requirement(self):
+        """Build the window action listing the linked data requirements.
+
+        :return: window action dict with a domain on the linked records
+        """
         self.ensure_one()
         waction = self.env.ref(
             "ssi_data_requirement_mixin.data_requirement_action"
@@ -156,6 +189,10 @@ class MixinDataRequirement(models.AbstractModel):
         return waction
 
     def _data_requirement_get_partner(self):
+        """Return the partner from ``_data_requirement_partner_field_name``.
+
+        :return: ``res.partner`` record, or ``False`` when not configured
+        """
         self.ensure_one()
 
         if not self._data_requirement_partner_field_name:
@@ -167,6 +204,10 @@ class MixinDataRequirement(models.AbstractModel):
         return getattr(self, self._data_requirement_partner_field_name)
 
     def _data_requirement_get_contact(self):
+        """Return the contact from ``_data_requirement_contact_field_name``.
+
+        :return: ``res.partner`` record, or ``False`` when not configured
+        """
         self.ensure_one()
 
         if not self._data_requirement_contact_field_name:
@@ -181,6 +222,10 @@ class MixinDataRequirement(models.AbstractModel):
     def _create_data_requirement(
         self,
     ):
+        """Create and link data requirements listed by the configurator.
+
+        Returns early when the configurator field does not exist.
+        """
         self.ensure_one()
         if not hasattr(self, self._data_requirement_configurator_field_name):
             return True

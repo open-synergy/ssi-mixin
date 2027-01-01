@@ -158,6 +158,7 @@ class DataRequirementPackage(models.Model):
             "restart_ok",
             "restart_approval_ok",
             "manual_number_ok",
+            "done_ok",
         ]
         res += policy_field
         return res
@@ -167,6 +168,11 @@ class DataRequirementPackage(models.Model):
         "data_requirement_ids.state",
     )
     def _compute_data_requirement_status(self):
+        """Derive the package fulfilment status from its data requirements.
+
+        ``not_needed`` without data requirements, ``done`` when all of them are
+        done, otherwise ``open``.
+        """
         for record in self:
             result = "not_needed"
             num_of_data_requirement = len(record.data_requirement_ids)
@@ -192,6 +198,7 @@ class DataRequirementPackage(models.Model):
         "date",
     )
     def onchange_date_commitment(self):
+        """Recompute ``date_commitment`` from ``duration_id`` and ``date``."""
         self.date_commitment = False
         if self.duration_id:
             self.date_commitment = self.duration_id.get_duration(self.date)
@@ -205,14 +212,20 @@ class DataRequirementPackage(models.Model):
             self.title = self.type_id.name
 
     def action_reload_detail(self):
+        """Rebuild the detail lines from the package type (Reload Detail button)."""
         for record in self.sudo():
             record._reload_detail()
 
     def action_create_data_requirement(self):
+        """Create data requirements for detail lines without one."""
         for record in self.sudo():
             record._create_data_requirement()
 
     def _reload_detail(self):
+        """Replace the detail lines with those of ``type_id``.
+
+        Data requirements linked to the current lines are deleted first.
+        """
         self.ensure_one()
         self._cleanup_data_requirement()
         self.detail_ids.unlink()
@@ -224,11 +237,13 @@ class DataRequirementPackage(models.Model):
             detail._create_package_detail(self)
 
     def _create_data_requirement(self):
+        """Create a data requirement for each detail line lacking ``data_id``."""
         self.ensure_one()
         for detail in self.detail_ids.filtered(lambda r: not r.data_id):
             detail._create_data_requirement()
 
     def _cleanup_data_requirement(self):
+        """Delete the data requirements linked to all detail lines."""
         self.ensure_one()
         for detail in self.detail_ids:
             detail._cleanup_data_requirement()

@@ -40,6 +40,12 @@
                             <field name="sequence" widget="handle" />
                             <field name="data_type_id" />
                         </tree>
+                        <form>
+                            <group name="detail_group_1">
+                                <field name="sequence" />
+                                <field name="data_type_id" />
+                            </group>
+                        </form>
                     </field>
                 </page>
             </xpath>

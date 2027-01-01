@@ -86,6 +86,16 @@
                                     domain="[('partner_id', '=', parent.partner_id), ('type_id', '=', type_id), ('package_id', '=', False)]"
                                 />
                         </tree>
+                        <form>
+                            <group name="detail_group_1">
+                                <field name="sequence" />
+                                <field name="type_id" />
+                                <field
+                                        name="data_id"
+                                        domain="[('partner_id', '=', parent.partner_id), ('type_id', '=', type_id), ('package_id', '=', False)]"
+                                    />
+                            </group>
+                        </form>
                     </field>
                 </page>
             </xpath>
