@@ -9,6 +9,8 @@
 ## Pre-Condition
 
 - **Record:** The record exists.
+- **Data:** No custom value uses a line of the template; otherwise the template cannot
+  be deleted.
 - **Config:** Developer mode is active (the **Technical** menu is visible).
 - **Access:** The user is in group _Settings_.
 
