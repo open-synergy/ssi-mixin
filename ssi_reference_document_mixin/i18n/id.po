@@ -7,21 +7,23 @@ msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-08 00:00+0000\n"
-"PO-Revision-Date: 2026-12-08 00:00+0000\n"
-"Last-Translator: \n"
-"Language-Team: \n"
+"PO-Revision-Date: 2027-01-01 07:06+0000\n"
+"Last-Translator: \"Claude (MCP Weblate)\" <claude-tutur@tutur.undagi.io>\n"
+"Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-mixin-14/"
+"ssi_reference_document_mixin/id/>\n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. module: ssi_reference_document_mixin
 #: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__message_needaction
 #: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__message_needaction
 #: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__message_needaction
 msgid "Action Needed"
-msgstr "Tindakan Diperlukan"
+msgstr "Perlu Tindakan"
 
 #. module: ssi_reference_document_mixin
 #: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__active
@@ -440,7 +442,7 @@ msgstr "Dokumen Rujukan"
 #: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__activity_user_id
 #: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__activity_user_id
 msgid "Responsible User"
-msgstr "Pengguna yang Bertanggung Jawab"
+msgstr "Pengguna Penanggung Jawab"
 
 #. module: ssi_reference_document_mixin
 #: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__sequence
@@ -485,7 +487,7 @@ msgstr "URL"
 #: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_category__message_unread
 #: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document_set__message_unread
 msgid "Unread Messages"
-msgstr "Pesan Belum Dibaca"
+msgstr "Pesan yang Belum Dibaca"
 
 #. module: ssi_reference_document_mixin
 #: model:ir.model.fields,field_description:ssi_reference_document_mixin.field_reference_document__message_unread_counter
