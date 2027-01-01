@@ -33,7 +33,7 @@ addon | version | maintainers | summary
 [ssi_m2o_configurator_mixin](ssi_m2o_configurator_mixin/) | 14.0.2.1.1 |  | Many2one Configurator Mixin
 [ssi_master_data_mixin](ssi_master_data_mixin/) | 14.0.4.4.2 |  | Master Data Mixin
 [ssi_multiple_approval_mixin](ssi_multiple_approval_mixin/) | 14.0.1.11.0 |  | Multiple Approval
-[ssi_operating_unit_mixin](ssi_operating_unit_mixin/) | 14.0.1.3.0 |  | Operating Unit Mixin
+[ssi_operating_unit_mixin](ssi_operating_unit_mixin/) | 14.0.1.3.1 |  | Operating Unit Mixin
 [ssi_partner_mixin](ssi_partner_mixin/) | 14.0.1.3.1 |  | Partner Mixin
 [ssi_policy_mixin](ssi_policy_mixin/) | 14.0.1.4.1 |  | Policy Mixin
 [ssi_pricelist_mixin](ssi_pricelist_mixin/) | 14.0.1.1.1 |  | Pricelist Mixin
@@ -57,11 +57,11 @@ addon | version | maintainers | summary
 [ssi_status_check_mixin](ssi_status_check_mixin/) | 14.0.2.4.7 |  | Status Check Mixin
 [ssi_tag_mixin](ssi_tag_mixin/) | 14.0.1.0.2 |  | Tag Mixin
 [ssi_term_condition_mixin](ssi_term_condition_mixin/) | 14.0.1.2.1 |  | Terms and Conditions Mixin
-[ssi_transaction_cancel_mixin](ssi_transaction_cancel_mixin/) | 14.0.1.14.2 |  | Transaction Mixin - Cancel State
-[ssi_transaction_confirm_mixin](ssi_transaction_confirm_mixin/) | 14.0.2.11.1 |  | Transaction Mixin - Waiting for Approval State
+[ssi_transaction_cancel_mixin](ssi_transaction_cancel_mixin/) | 14.0.1.14.3 |  | Transaction Mixin - Cancel State
+[ssi_transaction_confirm_mixin](ssi_transaction_confirm_mixin/) | 14.0.2.11.2 |  | Transaction Mixin - Waiting for Approval State
 [ssi_transaction_date_due_mixin](ssi_transaction_date_due_mixin/) | 14.0.1.0.2 |  | Transaction Mixin - Date Due
 [ssi_transaction_date_duration_mixin](ssi_transaction_date_duration_mixin/) | 14.0.1.0.2 |  | Transaction Date Duration Mixin
-[ssi_transaction_done_mixin](ssi_transaction_done_mixin/) | 14.0.1.14.2 |  | Transaction Mixin - Done State
+[ssi_transaction_done_mixin](ssi_transaction_done_mixin/) | 14.0.1.14.3 |  | Transaction Mixin - Done State
 [ssi_transaction_mixin](ssi_transaction_mixin/) | 14.0.4.17.3 |  | Transaction Mixin
 [ssi_transaction_open_mixin](ssi_transaction_open_mixin/) | 14.0.1.14.2 |  | Transaction Mixin - In Progress State
 [ssi_transaction_partner_mixin](ssi_transaction_partner_mixin/) | 14.0.1.1.1 |  | Transaction + Partner Mixin
