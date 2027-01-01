@@ -8,12 +8,35 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "PO-Revision-Date: 2026-12-08 00:00+0000\n"
 "Last-Translator: \n"
-"Language-Team: \n"
+"Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-mixin-14/"
+"ssi_custom_information_mixin/id/>\n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_custom_information_mixin
+#: code:addons/ssi_custom_information_mixin/models/custom_info_template.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Save custom information template\n"
+"Database ID: %s\n"
+"Problem: Another template with that name exists for that model.\n"
+"Solution: Use another name or edit the existing template.\n"
+msgstr ""
+
+#. module: ssi_custom_information_mixin
+#: code:addons/ssi_custom_information_mixin/models/custom_info_template_detail.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Save custom information template line\n"
+"Database ID: %s\n"
+"Problem: Another Property with that name exists for that Template.\n"
+"Solution: Remove the duplicated property line.\n"
+msgstr ""
 
 #. module: ssi_custom_information_mixin
 #: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_category__active
@@ -33,16 +56,6 @@ msgstr "Opsi yang Diizinkan"
 #: model:custom_info.property,name:ssi_custom_information_mixin.prop_haters
 msgid "Amount of people that hates him/her for being so smart"
 msgstr "Jumlah orang yang membencinya karena terlalu pintar"
-
-#. module: ssi_custom_information_mixin
-#: model:ir.model.constraint,message:ssi_custom_information_mixin.constraint_custom_info_template_detail_template_property
-msgid "Another Property with that name exists for that Template."
-msgstr "Properti lain dengan nama tersebut sudah ada pada templat ini."
-
-#. module: ssi_custom_information_mixin
-#: model:ir.model.constraint,message:ssi_custom_information_mixin.constraint_custom_info_template_name_model
-msgid "Another template with that name exists for that model."
-msgstr "Templat lain dengan nama tersebut sudah ada untuk model ini."
 
 #. module: ssi_custom_information_mixin
 #: model:ir.model,name:ssi_custom_information_mixin.model_custom_info_option
@@ -545,3 +558,9 @@ msgstr "Ya/Tidak"
 #: model:ir.model.fields,field_description:ssi_custom_information_mixin.field_custom_info_value__value_bool
 msgid "Yes/No value"
 msgstr "Nilai ya/tidak"
+
+#~ msgid "Another Property with that name exists for that Template."
+#~ msgstr "Properti lain dengan nama tersebut sudah ada pada templat ini."
+
+#~ msgid "Another template with that name exists for that model."
+#~ msgstr "Templat lain dengan nama tersebut sudah ada untuk model ini."
