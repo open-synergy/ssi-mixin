@@ -1,0 +1,147 @@
+setup:
+  steps:
+    - step: "Create property Color"
+      action: "create"
+      model: "custom_info.property"
+      save_as: "color"
+      values:
+        name: "Color"
+        code: "P-COLOR"
+        field_type: "str"
+    - step: "Create property Size"
+      action: "create"
+      model: "custom_info.property"
+      save_as: "size"
+      values:
+        name: "Size"
+        code: "P-SIZE"
+        field_type: "str"
+
+scenarios:
+  - name: "Template name is unique per model"
+    steps:
+      - step: "Create the first template"
+        action: "create"
+        model: "custom_info.template"
+        save_as: "template"
+        values:
+          name: "Unique T1"
+          model_id: "REF: base.model_res_partner"
+      - step: "Same name on the same model is rejected"
+        action: "create"
+        model: "custom_info.template"
+        expect_error:
+          type: "ValidationError"
+          message_contains: "Another template with that name exists"
+        values:
+          name: "Unique T1"
+          model_id: "REF: base.model_res_partner"
+
+  - name: "Archived templates still count, other models do not"
+    steps:
+      - step: "Create the first template"
+        action: "create"
+        model: "custom_info.template"
+        save_as: "template"
+        values:
+          name: "Archived T1"
+          model_id: "REF: base.model_res_partner"
+      - step: "Same name on another model is accepted"
+        action: "create"
+        model: "custom_info.template"
+        save_as: "other_model"
+        values:
+          name: "Archived T1"
+          model_id: "REF: base.model_res_users"
+      - step: "Check the other model template"
+        action: "assert"
+        target: "other_model"
+        asserts:
+          name:
+            type: "value"
+            expected: "Archived T1"
+      - step: "Archive the first template"
+        action: "write"
+        target: "template"
+        values:
+          active: false
+      - step: "Same name is rejected while the first one is archived"
+        action: "create"
+        model: "custom_info.template"
+        expect_error:
+          type: "ValidationError"
+          message_contains: "Another template with that name exists"
+        values:
+          name: "Archived T1"
+          model_id: "REF: base.model_res_partner"
+
+  - name: "Property is unique per template"
+    steps:
+      - step: "Create the first template"
+        action: "create"
+        model: "custom_info.template"
+        save_as: "template"
+        values:
+          name: "Property T1"
+          model_id: "REF: base.model_res_partner"
+      - step: "Create the second template"
+        action: "create"
+        model: "custom_info.template"
+        save_as: "template_two"
+        values:
+          name: "Property T2"
+          model_id: "REF: base.model_res_partner"
+      - step: "Add Color to the first template"
+        action: "create"
+        model: "custom_info.template_detail"
+        save_as: "line"
+        values:
+          template_id: "REC: template.id"
+          property_id: "REC: color.id"
+      - step: "Add Color again is rejected"
+        action: "create"
+        model: "custom_info.template_detail"
+        expect_error:
+          type: "ValidationError"
+          message_contains: "Another Property with that name exists"
+        values:
+          template_id: "REC: template.id"
+          property_id: "REC: color.id"
+      - step: "Color on another template is accepted"
+        action: "create"
+        model: "custom_info.template_detail"
+        save_as: "line_two"
+        values:
+          template_id: "REC: template_two.id"
+          property_id: "REC: color.id"
+      - step: "Check the second line"
+        action: "assert"
+        target: "line_two"
+        asserts:
+          display_name:
+            type: "value"
+            expected: "Property T2 - Color"
+
+  - name: "Property line display name"
+    steps:
+      - step: "Create the template"
+        action: "create"
+        model: "custom_info.template"
+        save_as: "template"
+        values:
+          name: "Display T1"
+          model_id: "REF: base.model_res_partner"
+      - step: "Add Color"
+        action: "create"
+        model: "custom_info.template_detail"
+        save_as: "line"
+        values:
+          template_id: "REC: template.id"
+          property_id: "REC: color.id"
+      - step: "Check the display name"
+        action: "assert"
+        target: "line"
+        asserts:
+          display_name:
+            type: "value"
+            expected: "Display T1 - Color"

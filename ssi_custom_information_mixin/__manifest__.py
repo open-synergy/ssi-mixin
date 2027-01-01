@@ -12,10 +12,12 @@
     "installable": True,
     "depends": [
         "ssi_decorator",
+        "web_tour",
     ],
     "data": [
         "security/ir.model.access.csv",
         "menu.xml",
+        "views/assets.xml",
         "templates/custom_information_templates.xml",
         "views/custom_info_category_views.xml",
         "views/custom_info_template_views.xml",

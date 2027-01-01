@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2027 OpenSynergy Indonesia
+     Copyright 2027 PT. Simetri Sinergi Indonesia
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <template
+        id="assets_tests"
+        name="ssi_custom_information_mixin assets tests"
+        inherit_id="web.assets_tests"
+    >
+        <xpath expr="." position="inside">
+            <script
+                type="text/javascript"
+                src="/ssi_custom_information_mixin/static/tests/tours/custom_info_category_tour.js"
+            />
+            <script
+                type="text/javascript"
+                src="/ssi_custom_information_mixin/static/tests/tours/custom_info_option_tour.js"
+            />
+            <script
+                type="text/javascript"
+                src="/ssi_custom_information_mixin/static/tests/tours/custom_info_option_set_tour.js"
+            />
+            <script
+                type="text/javascript"
+                src="/ssi_custom_information_mixin/static/tests/tours/custom_info_property_tour.js"
+            />
+            <script
+                type="text/javascript"
+                src="/ssi_custom_information_mixin/static/tests/tours/custom_info_template_tour.js"
+            />
+        </xpath>
+    </template>
+</odoo>
